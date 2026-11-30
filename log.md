@@ -1218,3 +1218,4 @@
 - `2026-11-29 11:52:33` `54597640` “In a world that has forgotten kindness, even a small mercy becomes an act of rebellion.”
 - `2026-11-29 11:52:33` `7569a8db` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
 - `2026-11-29 11:52:33` `46e10ac7` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
+- `2026-11-30 13:33:06` `382235c3` “The world will always find a reason to wage war. We must find a better reason to end one.”
