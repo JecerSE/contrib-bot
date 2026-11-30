@@ -1256,3 +1256,4 @@
 - `2026-11-30 13:33:06` `267bb8b1` “You call it peace because you have never been the one forced to kneel.”
 - `2026-11-30 13:33:06` `2d9414c0` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
 - `2026-11-30 13:33:06` `21108902` “We cannot demand that people trust us while refusing to tell them what we are doing.”
+- `2026-11-30 13:33:06` `e7b11a92` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
