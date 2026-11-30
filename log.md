@@ -1221,3 +1221,4 @@
 - `2026-11-30 13:33:06` `382235c3` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-11-30 13:33:06` `ff98425b` “I would rather face an uncertain future with my own choices than a perfect future someone chose for me.”
 - `2026-11-30 13:33:06` `570cfb5e` “A promise made to the dead is meaningless if we abandon the living to keep it.”
+- `2026-11-30 13:33:06` `f9227262` “History remembers the victors. The land remembers everyone.”
