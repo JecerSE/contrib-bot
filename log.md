@@ -1252,3 +1252,4 @@
 - `2026-11-30 13:33:06` `a041a9d9` “The past is not a prison unless we keep rebuilding its walls.”
 - `2026-11-30 13:33:06` `f4c1e26d` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
 - `2026-11-30 13:33:06` `3ff8b5e8` “No ideology can absolve a person of the suffering they knowingly inflict.”
+- `2026-11-30 13:33:06` `2bcab63a` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
