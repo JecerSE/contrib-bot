@@ -1243,3 +1243,4 @@
 - `2026-11-30 13:33:06` `fffb0f7d` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
 - `2026-11-30 13:33:06` `26796cbd` “We inherited a broken world. That does not give us permission to break it further.”
 - `2026-11-30 13:33:06` `d76420f6` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
+- `2026-11-30 13:33:06` `72a25947` “We are not innocent merely because our enemies are cruel.”
