@@ -1224,3 +1224,4 @@
 - `2026-11-30 13:33:06` `f9227262` “History remembers the victors. The land remembers everyone.”
 - `2026-11-30 13:33:06` `f86127a9` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
 - `2026-11-30 13:33:06` `46913289` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
+- `2026-11-30 13:33:06` `bced2b9c` “Every fallen enemy was someone else's reason to keep going.”
