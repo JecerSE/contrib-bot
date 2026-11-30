@@ -1258,3 +1258,4 @@
 - `2026-11-30 13:33:06` `21108902` “We cannot demand that people trust us while refusing to tell them what we are doing.”
 - `2026-11-30 13:33:06` `e7b11a92` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
 - `2026-11-30 13:33:06` `d20060c7` “I used to think justice meant making the guilty suffer. Now I wonder whether it means preventing another innocent person from suffering.”
+- `2026-11-30 13:33:06` `e18d1ebe` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
