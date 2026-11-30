@@ -1230,3 +1230,4 @@
 - `2026-11-30 13:33:06` `c971f543` “We speak of sacrifice as though suffering automatically makes us righteous.”
 - `2026-11-30 13:33:06` `61994f2e` “When the last light disappears, someone must remember that darkness was never the same thing as emptiness.”
 - `2026-11-30 13:33:06` `179d12ef` “We call them casualties because numbers are easier to mourn than names.”
+- `2026-11-30 13:33:06` `b0fcde18` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
