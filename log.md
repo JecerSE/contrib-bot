@@ -1239,3 +1239,4 @@
 - `2026-11-30 13:33:06` `5509d6b5` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
 - `2026-11-30 13:33:06` `51c7f572` “You call it peace because you have never been the one forced to kneel.”
 - `2026-11-30 13:33:06` `7da1c8aa` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
+- `2026-11-30 13:33:06` `3de5e45f` “A flag cannot bury the people who died beneath it.”
