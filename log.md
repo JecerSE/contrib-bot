@@ -1234,3 +1234,4 @@
 - `2026-11-30 13:33:06` `81417de9` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
 - `2026-11-30 13:33:06` `6f703404` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
 - `2026-11-30 13:33:06` `a9250a83` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
+- `2026-11-30 13:33:06` `5e891051` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
