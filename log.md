@@ -1248,3 +1248,4 @@
 - `2026-11-30 13:33:06` `11ff30c1` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
 - `2026-11-30 13:33:06` `a2164455` “A monster is simply a person whose suffering no one bothered to understand.”
 - `2026-11-30 13:33:06` `1528639d` “The snow covers every footprint eventually. It does not mean no one ever walked there.”
+- `2026-11-30 13:33:06` `217e3db4` “Even now, after everything, I still want to believe that people can choose differently.”
