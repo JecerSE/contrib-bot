@@ -1241,3 +1241,4 @@
 - `2026-11-30 13:33:06` `7da1c8aa` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
 - `2026-11-30 13:33:06` `3de5e45f` “A flag cannot bury the people who died beneath it.”
 - `2026-11-30 13:33:06` `fffb0f7d` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
+- `2026-11-30 13:33:06` `26796cbd` “We inherited a broken world. That does not give us permission to break it further.”
