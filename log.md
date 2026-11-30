@@ -1253,3 +1253,4 @@
 - `2026-11-30 13:33:06` `f4c1e26d` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
 - `2026-11-30 13:33:06` `3ff8b5e8` “No ideology can absolve a person of the suffering they knowingly inflict.”
 - `2026-11-30 13:33:06` `2bcab63a` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
+- `2026-11-30 13:33:06` `267bb8b1` “You call it peace because you have never been the one forced to kneel.”
