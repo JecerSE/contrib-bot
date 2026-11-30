@@ -1237,3 +1237,4 @@
 - `2026-11-30 13:33:06` `5e891051` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
 - `2026-11-30 13:33:06` `4ba386dd` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
 - `2026-11-30 13:33:06` `5509d6b5` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
+- `2026-11-30 13:33:06` `51c7f572` “You call it peace because you have never been the one forced to kneel.”
