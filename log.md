@@ -1233,3 +1233,4 @@
 - `2026-11-30 13:33:06` `b0fcde18` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
 - `2026-11-30 13:33:06` `81417de9` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
 - `2026-11-30 13:33:06` `6f703404` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
+- `2026-11-30 13:33:06` `a9250a83` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
