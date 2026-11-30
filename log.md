@@ -1228,3 +1228,4 @@
 - `2026-11-30 13:33:06` `b5bea785` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-11-30 13:33:06` `41911649` “We call it the cost of progress when we do not want to admit who paid the price.”
 - `2026-11-30 13:33:06` `c971f543` “We speak of sacrifice as though suffering automatically makes us righteous.”
+- `2026-11-30 13:33:06` `61994f2e` “When the last light disappears, someone must remember that darkness was never the same thing as emptiness.”
