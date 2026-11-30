@@ -1225,3 +1225,4 @@
 - `2026-11-30 13:33:06` `f86127a9` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
 - `2026-11-30 13:33:06` `46913289` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
 - `2026-11-30 13:33:06` `bced2b9c` “Every fallen enemy was someone else's reason to keep going.”
+- `2026-11-30 13:33:06` `b5bea785` “The world will always find a reason to wage war. We must find a better reason to end one.”
