@@ -1246,3 +1246,4 @@
 - `2026-11-30 13:33:06` `72a25947` “We are not innocent merely because our enemies are cruel.”
 - `2026-11-30 13:33:06` `a02e79ce` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
 - `2026-11-30 13:33:06` `11ff30c1` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
+- `2026-11-30 13:33:06` `a2164455` “A monster is simply a person whose suffering no one bothered to understand.”
