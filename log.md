@@ -1254,3 +1254,4 @@
 - `2026-11-30 13:33:06` `3ff8b5e8` “No ideology can absolve a person of the suffering they knowingly inflict.”
 - `2026-11-30 13:33:06` `2bcab63a` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
 - `2026-11-30 13:33:06` `267bb8b1` “You call it peace because you have never been the one forced to kneel.”
+- `2026-11-30 13:33:06` `2d9414c0` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
