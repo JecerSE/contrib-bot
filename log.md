@@ -1244,3 +1244,4 @@
 - `2026-11-30 13:33:06` `26796cbd` “We inherited a broken world. That does not give us permission to break it further.”
 - `2026-11-30 13:33:06` `d76420f6` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
 - `2026-11-30 13:33:06` `72a25947` “We are not innocent merely because our enemies are cruel.”
+- `2026-11-30 13:33:06` `a02e79ce` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
