@@ -1240,3 +1240,4 @@
 - `2026-11-30 13:33:06` `51c7f572` “You call it peace because you have never been the one forced to kneel.”
 - `2026-11-30 13:33:06` `7da1c8aa` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
 - `2026-11-30 13:33:06` `3de5e45f` “A flag cannot bury the people who died beneath it.”
+- `2026-11-30 13:33:06` `fffb0f7d` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
