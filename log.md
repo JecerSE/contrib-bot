@@ -1266,3 +1266,4 @@
 - `2026-12-01 20:57:49` `ed053907` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
 - `2026-12-01 20:57:49` `4b1b62b7` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
 - `2026-12-01 20:57:49` `8ba030ea` “Do not mistake my silence for acceptance. Some wounds have simply exhausted their words.”
+- `2026-12-01 20:57:49` `7ac506ac` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
