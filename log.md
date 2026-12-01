@@ -1287,3 +1287,4 @@
 - `2026-12-01 20:57:49` `d853a2a5` “Sometimes the bravest thing a warrior can do is put down their weapon.”
 - `2026-12-01 20:57:50` `490dbb20` “In a world that has forgotten kindness, even a small mercy becomes an act of rebellion.”
 - `2026-12-01 20:57:50` `4216e30e` “A name is the smallest monument we can give someone who has disappeared.”
+- `2026-12-01 20:57:50` `94bbdcd3` “You call it peace because you have never been the one forced to kneel.”
