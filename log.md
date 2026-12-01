@@ -1275,3 +1275,4 @@
 - `2026-12-01 20:57:49` `9cf5e4c4` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-12-01 20:57:49` `0ba4ccfa` “The strongest walls are often built by those who are most afraid.”
 - `2026-12-01 20:57:49` `81282239` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
+- `2026-12-01 20:57:49` `bc7ee09a` “No one is born wanting to become a weapon. Someone always teaches them.”
