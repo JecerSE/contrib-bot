@@ -1270,3 +1270,4 @@
 - `2026-12-01 20:57:49` `e48bc700` “We survived the catastrophe, yet somehow forgot how to live.”
 - `2026-12-01 20:57:49` `9a1055c6` “The dead may be beyond our reach, but the living are still our responsibility.”
 - `2026-12-01 20:57:49` `8ad99b0d` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
+- `2026-12-01 20:57:49` `f3e406d9` “The most dangerous lie is the one that makes cruelty feel necessary.”
