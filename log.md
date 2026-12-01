@@ -1307,3 +1307,4 @@
 - `2026-12-01 20:57:50` `669a3d1b` “The past is not a prison unless we keep rebuilding its walls.”
 - `2026-12-01 20:57:50` `78a72385` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
 - `2026-12-01 20:57:50` `f08ea33a` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
+- `2026-12-01 20:57:50` `9179fb95` “If you must hate someone, at least have the courage to look them in the eyes.”
