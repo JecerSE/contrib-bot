@@ -1302,3 +1302,4 @@
 - `2026-12-01 20:57:50` `a7a83479` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-01 20:57:50` `a63d3006` “We call it the cost of progress when we do not want to admit who paid the price.”
 - `2026-12-01 20:57:50` `c4f5b27f` “Perhaps forgiveness is not forgetting what happened, but refusing to let it happen again.”
+- `2026-12-01 20:57:50` `9609a8d8` “I used to think justice meant making the guilty suffer. Now I wonder whether it means preventing another innocent person from suffering.”
