@@ -1269,3 +1269,4 @@
 - `2026-12-01 20:57:49` `7ac506ac` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
 - `2026-12-01 20:57:49` `e48bc700` “We survived the catastrophe, yet somehow forgot how to live.”
 - `2026-12-01 20:57:49` `9a1055c6` “The dead may be beyond our reach, but the living are still our responsibility.”
+- `2026-12-01 20:57:49` `8ad99b0d` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
