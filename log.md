@@ -1267,3 +1267,4 @@
 - `2026-12-01 20:57:49` `4b1b62b7` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
 - `2026-12-01 20:57:49` `8ba030ea` “Do not mistake my silence for acceptance. Some wounds have simply exhausted their words.”
 - `2026-12-01 20:57:49` `7ac506ac` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
+- `2026-12-01 20:57:49` `e48bc700` “We survived the catastrophe, yet somehow forgot how to live.”
