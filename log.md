@@ -1300,3 +1300,4 @@
 - `2026-12-01 20:57:50` `56269723` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
 - `2026-12-01 20:57:50` `2b9c9da7` “A leader's greatest failure is not losing a battle. It is forgetting the people the battle was supposed to protect.”
 - `2026-12-01 20:57:50` `a7a83479` “You cannot save everyone. But that does not make the ones you save insignificant.”
+- `2026-12-01 20:57:50` `a63d3006` “We call it the cost of progress when we do not want to admit who paid the price.”
