@@ -1284,3 +1284,4 @@
 - `2026-12-01 20:57:49` `a7a9fe35` “No ideology can absolve a person of the suffering they knowingly inflict.”
 - `2026-12-01 20:57:49` `13d883f8` “If you must hate someone, at least have the courage to look them in the eyes.”
 - `2026-12-01 20:57:49` `ef6c9ae0` “A flag cannot bury the people who died beneath it.”
+- `2026-12-01 20:57:49` `d853a2a5` “Sometimes the bravest thing a warrior can do is put down their weapon.”
