@@ -1273,3 +1273,4 @@
 - `2026-12-01 20:57:49` `f3e406d9` “The most dangerous lie is the one that makes cruelty feel necessary.”
 - `2026-12-01 20:57:49` `79553189` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
 - `2026-12-01 20:57:49` `9cf5e4c4` “The world will always find a reason to wage war. We must find a better reason to end one.”
+- `2026-12-01 20:57:49` `0ba4ccfa` “The strongest walls are often built by those who are most afraid.”
