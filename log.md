@@ -1294,3 +1294,4 @@
 - `2026-12-01 20:57:50` `dee6c6a3` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-12-01 20:57:50` `f44f5769` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
 - `2026-12-01 20:57:50` `d142bb01` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
+- `2026-12-01 20:57:50` `310579ba` “I remember every face I failed to save. That is why I cannot afford to stop.”
