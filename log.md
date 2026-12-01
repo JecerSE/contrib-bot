@@ -1262,3 +1262,4 @@
 - `2026-11-30 13:33:06` `0a71b2d2` “I do not need the world to forgive me. I need it to stop making the same mistakes.”
 - `2026-12-01 20:57:49` `13e8ae7a` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
 - `2026-12-01 20:57:49` `481e6a4b` “We speak of sacrifice as though suffering automatically makes us righteous.”
+- `2026-12-01 20:57:49` `7f5969e6` “The past is not a prison unless we keep rebuilding its walls.”
