@@ -1282,3 +1282,4 @@
 - `2026-12-01 20:57:49` `56fa0154` “I remember every face I failed to save. That is why I cannot afford to stop.”
 - `2026-12-01 20:57:49` `13dab9e7` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
 - `2026-12-01 20:57:49` `a7a9fe35` “No ideology can absolve a person of the suffering they knowingly inflict.”
+- `2026-12-01 20:57:49` `13d883f8` “If you must hate someone, at least have the courage to look them in the eyes.”
