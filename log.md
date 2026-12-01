@@ -1276,3 +1276,4 @@
 - `2026-12-01 20:57:49` `0ba4ccfa` “The strongest walls are often built by those who are most afraid.”
 - `2026-12-01 20:57:49` `81282239` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
 - `2026-12-01 20:57:49` `bc7ee09a` “No one is born wanting to become a weapon. Someone always teaches them.”
+- `2026-12-01 20:57:49` `bcd69c64` “We call it the cost of progress when we do not want to admit who paid the price.”
