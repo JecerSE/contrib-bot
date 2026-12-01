@@ -1265,3 +1265,4 @@
 - `2026-12-01 20:57:49` `7f5969e6` “The past is not a prison unless we keep rebuilding its walls.”
 - `2026-12-01 20:57:49` `ed053907` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
 - `2026-12-01 20:57:49` `4b1b62b7` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
+- `2026-12-01 20:57:49` `8ba030ea` “Do not mistake my silence for acceptance. Some wounds have simply exhausted their words.”
