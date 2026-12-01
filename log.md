@@ -1281,3 +1281,4 @@
 - `2026-12-01 20:57:49` `4d5eb1cc` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
 - `2026-12-01 20:57:49` `56fa0154` “I remember every face I failed to save. That is why I cannot afford to stop.”
 - `2026-12-01 20:57:49` `13dab9e7` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
+- `2026-12-01 20:57:49` `a7a9fe35` “No ideology can absolve a person of the suffering they knowingly inflict.”
