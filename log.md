@@ -1306,3 +1306,4 @@
 - `2026-12-01 20:57:50` `ec761fd7` “When everyone demands that you choose a side, refusing to hate can become its own kind of resistance.”
 - `2026-12-01 20:57:50` `669a3d1b` “The past is not a prison unless we keep rebuilding its walls.”
 - `2026-12-01 20:57:50` `78a72385` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
+- `2026-12-01 20:57:50` `f08ea33a` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
