@@ -1297,3 +1297,4 @@
 - `2026-12-01 20:57:50` `310579ba` “I remember every face I failed to save. That is why I cannot afford to stop.”
 - `2026-12-01 20:57:50` `76c55ddb` “The strongest walls are often built by those who are most afraid.”
 - `2026-12-01 20:57:50` `10abe352` “In a world that has forgotten kindness, even a small mercy becomes an act of rebellion.”
+- `2026-12-01 20:57:50` `56269723` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
