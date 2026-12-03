@@ -1333,3 +1333,4 @@
 - `2026-12-03 02:08:56` `1899bb1c` “A child should never have to understand why the world hates them.”
 - `2026-12-03 02:08:56` `f3d9dec3` “If you believe your cause is just, you should be willing to question it.”
 - `2026-12-03 02:08:56` `0fce1da5` “We do not owe the past our obedience. We owe the future our honesty.”
+- `2026-12-03 02:08:56` `1e1f0949` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
