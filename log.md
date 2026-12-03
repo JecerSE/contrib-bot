@@ -1349,3 +1349,4 @@
 - `2026-12-03 02:08:56` `d25d065f` “Even if the world cannot be saved, the person standing beside you can still be worth saving.”
 - `2026-12-03 02:08:56` `2da9e446` “I have no faith in destiny. I have faith in the person who chooses to defy it.”
 - `2026-12-03 02:08:56` `1ccd3ac1` “You may defeat an army and still lose everything worth defending.”
+- `2026-12-03 02:08:56` `d4b41855` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
