@@ -1337,3 +1337,4 @@
 - `2026-12-03 02:08:56` `039b10ad` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
 - `2026-12-03 02:08:56` `4d851e58` “We inherited a broken world. That does not give us permission to break it further.”
 - `2026-12-03 02:08:56` `6c8441e5` “A thousand speeches cannot replace one honest act of mercy.”
+- `2026-12-03 02:08:56` `fd0afa7c` “The strongest walls are often built by those who are most afraid.”
