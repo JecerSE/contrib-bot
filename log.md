@@ -1332,3 +1332,4 @@
 - `2026-12-03 02:08:56` `7c7332af` “When everyone demands that you choose a side, refusing to hate can become its own kind of resistance.”
 - `2026-12-03 02:08:56` `1899bb1c` “A child should never have to understand why the world hates them.”
 - `2026-12-03 02:08:56` `f3d9dec3` “If you believe your cause is just, you should be willing to question it.”
+- `2026-12-03 02:08:56` `0fce1da5` “We do not owe the past our obedience. We owe the future our honesty.”
