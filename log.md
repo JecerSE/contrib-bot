@@ -1335,3 +1335,4 @@
 - `2026-12-03 02:08:56` `0fce1da5` “We do not owe the past our obedience. We owe the future our honesty.”
 - `2026-12-03 02:08:56` `1e1f0949` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
 - `2026-12-03 02:08:56` `039b10ad` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
+- `2026-12-03 02:08:56` `4d851e58` “We inherited a broken world. That does not give us permission to break it further.”
