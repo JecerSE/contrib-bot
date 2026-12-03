@@ -1323,3 +1323,4 @@
 - `2026-12-03 02:08:56` `f092fe59` “The world calls us dangerous because it is easier than admitting what made us this way.”
 - `2026-12-03 02:08:56` `d288d036` “When everyone demands that you choose a side, refusing to hate can become its own kind of resistance.”
 - `2026-12-03 02:08:56` `5f536341` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
+- `2026-12-03 02:08:56` `c0156cdb` “We speak of sacrifice as though suffering automatically makes us righteous.”
