@@ -1352,3 +1352,4 @@
 - `2026-12-03 02:08:56` `d4b41855` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
 - `2026-12-03 02:08:56` `8dfabaf8` “Even now, after everything, I still want to believe that people can choose differently.”
 - `2026-12-03 02:08:56` `943d5ea0` “Do not ask me whether I believe in humanity. Ask me what I am willing to do for it.”
+- `2026-12-03 02:08:56` `21032912` “The most dangerous lie is the one that makes cruelty feel necessary.”
