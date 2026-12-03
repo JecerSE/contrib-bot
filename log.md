@@ -1327,3 +1327,4 @@
 - `2026-12-03 02:08:56` `6a466571` “The innocent are not protected by good intentions. Someone must stand between them and the world.”
 - `2026-12-03 02:08:56` `2d6a7e2f` “In a world that has forgotten kindness, even a small mercy becomes an act of rebellion.”
 - `2026-12-03 02:08:56` `b1f299cb` “There are wounds that medicine cannot heal and apologies that arrive too late.”
+- `2026-12-03 02:08:56` `f12bd704` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
