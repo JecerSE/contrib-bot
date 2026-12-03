@@ -1311,3 +1311,4 @@
 - `2026-12-03 02:08:56` `2bc6b138` “Every fallen enemy was someone else's reason to keep going.”
 - `2026-12-03 02:08:56` `4d5bf3ec` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
 - `2026-12-03 02:08:56` `d96e9ae4` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
+- `2026-12-03 02:08:56` `4871f1a9` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
