@@ -1339,3 +1339,4 @@
 - `2026-12-03 02:08:56` `6c8441e5` “A thousand speeches cannot replace one honest act of mercy.”
 - `2026-12-03 02:08:56` `fd0afa7c` “The strongest walls are often built by those who are most afraid.”
 - `2026-12-03 02:08:56` `d17cdd4f` “The past is not a prison unless we keep rebuilding its walls.”
+- `2026-12-03 02:08:56` `2aa21e0d` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
