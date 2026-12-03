@@ -1315,3 +1315,4 @@
 - `2026-12-03 02:08:56` `6bd2110f` “Even now, after everything, I still want to believe that people can choose differently.”
 - `2026-12-03 02:08:56` `3388c8a0` “Do not mistake my silence for acceptance. Some wounds have simply exhausted their words.”
 - `2026-12-03 02:08:56` `d9fcf178` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
+- `2026-12-03 02:08:56` `d77c4f38` “I used to think justice meant making the guilty suffer. Now I wonder whether it means preventing another innocent person from suffering.”
