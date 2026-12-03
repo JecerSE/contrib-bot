@@ -1329,3 +1329,4 @@
 - `2026-12-03 02:08:56` `b1f299cb` “There are wounds that medicine cannot heal and apologies that arrive too late.”
 - `2026-12-03 02:08:56` `f12bd704` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
 - `2026-12-03 02:08:56` `dacdd771` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
+- `2026-12-03 02:08:56` `7c7332af` “When everyone demands that you choose a side, refusing to hate can become its own kind of resistance.”
