@@ -1321,3 +1321,4 @@
 - `2026-12-03 02:08:56` `0279a185` “You cannot save a person by taking away every choice that makes them human.”
 - `2026-12-03 02:08:56` `5771b8d5` “We inherited a broken world. That does not give us permission to break it further.”
 - `2026-12-03 02:08:56` `f092fe59` “The world calls us dangerous because it is easier than admitting what made us this way.”
+- `2026-12-03 02:08:56` `d288d036` “When everyone demands that you choose a side, refusing to hate can become its own kind of resistance.”
