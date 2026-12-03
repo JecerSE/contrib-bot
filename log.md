@@ -1317,3 +1317,4 @@
 - `2026-12-03 02:08:56` `d9fcf178` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
 - `2026-12-03 02:08:56` `d77c4f38` “I used to think justice meant making the guilty suffer. Now I wonder whether it means preventing another innocent person from suffering.”
 - `2026-12-03 02:08:56` `83f13a1f` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
+- `2026-12-03 02:08:56` `e3ed3c3c` “A flag cannot bury the people who died beneath it.”
