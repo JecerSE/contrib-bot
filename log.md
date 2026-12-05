@@ -1380,3 +1380,4 @@
 - `2026-12-05 11:52:49` `1960922e` “You may defeat an army and still lose everything worth defending.”
 - `2026-12-05 11:52:49` `9f615e48` “We cannot demand that people trust us while refusing to tell them what we are doing.”
 - `2026-12-05 11:52:49` `a2a64203` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
+- `2026-12-05 11:52:49` `a077a1c5` “We call it the cost of progress when we do not want to admit who paid the price.”
