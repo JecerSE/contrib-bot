@@ -1361,3 +1361,4 @@
 - `2026-12-05 11:52:49` `01beed20` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
 - `2026-12-05 11:52:49` `415af69c` “A child should never have to understand why the world hates them.”
 - `2026-12-05 11:52:49` `0832b2cd` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
+- `2026-12-05 11:52:49` `f6b7eacd` “The world calls us dangerous because it is easier than admitting what made us this way.”
