@@ -1386,3 +1386,4 @@
 - `2026-12-05 11:52:49` `4ea6671b` “If mercy is weakness, then perhaps the world has misunderstood strength.”
 - `2026-12-05 11:52:49` `421e9998` “Even now, after everything, I still want to believe that people can choose differently.”
 - `2026-12-05 11:52:49` `c94e8c30` “We call them casualties because numbers are easier to mourn than names.”
+- `2026-12-05 11:52:49` `4b420160` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
