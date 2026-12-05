@@ -1388,3 +1388,4 @@
 - `2026-12-05 11:52:49` `c94e8c30` “We call them casualties because numbers are easier to mourn than names.”
 - `2026-12-05 11:52:49` `4b420160` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
 - `2026-12-05 11:52:49` `8c74ef24` “The snow covers every footprint eventually. It does not mean no one ever walked there.”
+- `2026-12-05 11:52:49` `f8d9febe` “If you believe your cause is just, you should be willing to question it.”
