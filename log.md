@@ -1376,3 +1376,4 @@
 - `2026-12-05 11:52:49` `7ab687b6` “No ideology can absolve a person of the suffering they knowingly inflict.”
 - `2026-12-05 11:52:49` `da035d31` “We survived the catastrophe, yet somehow forgot how to live.”
 - `2026-12-05 11:52:49` `336f2a8f` “History remembers the victors. The land remembers everyone.”
+- `2026-12-05 11:52:49` `391260d6` “You call it peace because you have never been the one forced to kneel.”
