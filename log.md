@@ -1385,3 +1385,4 @@
 - `2026-12-05 11:52:49` `7efd0037` “A single act of kindness cannot repair the world, but it can change the world of the person who receives it.”
 - `2026-12-05 11:52:49` `4ea6671b` “If mercy is weakness, then perhaps the world has misunderstood strength.”
 - `2026-12-05 11:52:49` `421e9998` “Even now, after everything, I still want to believe that people can choose differently.”
+- `2026-12-05 11:52:49` `c94e8c30` “We call them casualties because numbers are easier to mourn than names.”
