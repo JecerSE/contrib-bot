@@ -1370,3 +1370,4 @@
 - `2026-12-05 11:52:49` `b025eee1` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
 - `2026-12-05 11:52:49` `0b20e0d7` “We survived the catastrophe, yet somehow forgot how to live.”
 - `2026-12-05 11:52:49` `ab34073b` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
+- `2026-12-05 11:52:49` `1669775c` “You cannot save a person by taking away every choice that makes them human.”
