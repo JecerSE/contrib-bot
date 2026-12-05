@@ -1374,3 +1374,4 @@
 - `2026-12-05 11:52:49` `21b4d21e` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
 - `2026-12-05 11:52:49` `5811c4cd` “A leader's greatest failure is not losing a battle. It is forgetting the people the battle was supposed to protect.”
 - `2026-12-05 11:52:49` `7ab687b6` “No ideology can absolve a person of the suffering they knowingly inflict.”
+- `2026-12-05 11:52:49` `da035d31` “We survived the catastrophe, yet somehow forgot how to live.”
