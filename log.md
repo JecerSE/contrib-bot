@@ -1362,3 +1362,4 @@
 - `2026-12-05 11:52:49` `415af69c` “A child should never have to understand why the world hates them.”
 - `2026-12-05 11:52:49` `0832b2cd` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
 - `2026-12-05 11:52:49` `f6b7eacd` “The world calls us dangerous because it is easier than admitting what made us this way.”
+- `2026-12-05 11:52:49` `a110c931` “We were born beneath the same sky, yet somehow learned to call one another enemies.”
