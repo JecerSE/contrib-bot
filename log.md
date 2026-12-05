@@ -1378,3 +1378,4 @@
 - `2026-12-05 11:52:49` `336f2a8f` “History remembers the victors. The land remembers everyone.”
 - `2026-12-05 11:52:49` `391260d6` “You call it peace because you have never been the one forced to kneel.”
 - `2026-12-05 11:52:49` `1960922e` “You may defeat an army and still lose everything worth defending.”
+- `2026-12-05 11:52:49` `9f615e48` “We cannot demand that people trust us while refusing to tell them what we are doing.”
