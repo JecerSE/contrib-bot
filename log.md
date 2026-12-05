@@ -1363,3 +1363,4 @@
 - `2026-12-05 11:52:49` `0832b2cd` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
 - `2026-12-05 11:52:49` `f6b7eacd` “The world calls us dangerous because it is easier than admitting what made us this way.”
 - `2026-12-05 11:52:49` `a110c931` “We were born beneath the same sky, yet somehow learned to call one another enemies.”
+- `2026-12-05 11:52:49` `9afc6684` “We do not fight because we believe we can win. We fight because surrender has already cost us too much.”
