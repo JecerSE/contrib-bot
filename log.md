@@ -1371,3 +1371,4 @@
 - `2026-12-05 11:52:49` `0b20e0d7` “We survived the catastrophe, yet somehow forgot how to live.”
 - `2026-12-05 11:52:49` `ab34073b` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
 - `2026-12-05 11:52:49` `1669775c` “You cannot save a person by taking away every choice that makes them human.”
+- `2026-12-05 11:52:49` `21b4d21e` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
