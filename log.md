@@ -1365,3 +1365,4 @@
 - `2026-12-05 11:52:49` `a110c931` “We were born beneath the same sky, yet somehow learned to call one another enemies.”
 - `2026-12-05 11:52:49` `9afc6684` “We do not fight because we believe we can win. We fight because surrender has already cost us too much.”
 - `2026-12-05 11:52:49` `77786349` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
+- `2026-12-05 11:52:49` `cef9e82f` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
