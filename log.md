@@ -1367,3 +1367,4 @@
 - `2026-12-05 11:52:49` `77786349` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
 - `2026-12-05 11:52:49` `cef9e82f` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
 - `2026-12-05 11:52:49` `fb34a2c8` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
+- `2026-12-05 11:52:49` `b025eee1` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
