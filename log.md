@@ -1417,3 +1417,4 @@
 - `2026-12-06 11:49:34` `d870d67b` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
 - `2026-12-06 11:49:34` `99da3c9b` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
 - `2026-12-06 11:49:34` `e5cd5bb4` “We were born beneath the same sky, yet somehow learned to call one another enemies.”
+- `2026-12-06 11:49:34` `d77438ca` “You call it peace because you have never been the one forced to kneel.”
