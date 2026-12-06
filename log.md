@@ -1393,3 +1393,4 @@
 - `2026-12-05 11:52:49` `c6daa274` “We do not owe the past our obedience. We owe the future our honesty.”
 - `2026-12-06 11:49:33` `d52700b8` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
 - `2026-12-06 11:49:34` `f3169772` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
+- `2026-12-06 11:49:34` `70c1a342` “Do not mistake my silence for acceptance. Some wounds have simply exhausted their words.”
