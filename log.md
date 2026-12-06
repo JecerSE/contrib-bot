@@ -1419,3 +1419,4 @@
 - `2026-12-06 11:49:34` `e5cd5bb4` “We were born beneath the same sky, yet somehow learned to call one another enemies.”
 - `2026-12-06 11:49:34` `d77438ca` “You call it peace because you have never been the one forced to kneel.”
 - `2026-12-06 11:49:34` `b4fe5824` “We speak of sacrifice as though suffering automatically makes us righteous.”
+- `2026-12-06 11:49:34` `a059afae` “No ideology can absolve a person of the suffering they knowingly inflict.”
