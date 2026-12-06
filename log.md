@@ -1411,3 +1411,4 @@
 - `2026-12-06 11:49:34` `bc2424f3` “A single act of kindness cannot repair the world, but it can change the world of the person who receives it.”
 - `2026-12-06 11:49:34` `2e380748` “You may defeat an army and still lose everything worth defending.”
 - `2026-12-06 11:49:34` `c2f6018c` “A promise made to the dead is meaningless if we abandon the living to keep it.”
+- `2026-12-06 11:49:34` `402fd835` “There is no glory in war for those who must live with its consequences.”
