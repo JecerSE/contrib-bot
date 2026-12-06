@@ -1406,3 +1406,4 @@
 - `2026-12-06 11:49:34` `429beaee` “A single act of kindness cannot repair the world, but it can change the world of the person who receives it.”
 - `2026-12-06 11:49:34` `4fe2087f` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
 - `2026-12-06 11:49:34` `ff3d201b` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
+- `2026-12-06 11:49:34` `4fe0cbdc` “A name is the smallest monument we can give someone who has disappeared.”
