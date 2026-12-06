@@ -1404,3 +1404,4 @@
 - `2026-12-06 11:49:34` `316c7ce5` “A name is the smallest monument we can give someone who has disappeared.”
 - `2026-12-06 11:49:34` `fd7173ac` “When the last light disappears, someone must remember that darkness was never the same thing as emptiness.”
 - `2026-12-06 11:49:34` `429beaee` “A single act of kindness cannot repair the world, but it can change the world of the person who receives it.”
+- `2026-12-06 11:49:34` `4fe2087f` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
