@@ -1400,3 +1400,4 @@
 - `2026-12-06 11:49:34` `5f82fc44` “Sometimes the bravest thing a warrior can do is put down their weapon.”
 - `2026-12-06 11:49:34` `94c4fdfc` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
 - `2026-12-06 11:49:34` `2bfc5e46` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
+- `2026-12-06 11:49:34` `63164adf` “The future is not innocent simply because it has not happened yet.”
