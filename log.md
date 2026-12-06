@@ -1413,3 +1413,4 @@
 - `2026-12-06 11:49:34` `c2f6018c` “A promise made to the dead is meaningless if we abandon the living to keep it.”
 - `2026-12-06 11:49:34` `402fd835` “There is no glory in war for those who must live with its consequences.”
 - `2026-12-06 11:49:34` `82cc05cf` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
+- `2026-12-06 11:49:34` `561368bf` “The world will always find a reason to wage war. We must find a better reason to end one.”
