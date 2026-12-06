@@ -1415,3 +1415,4 @@
 - `2026-12-06 11:49:34` `82cc05cf` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
 - `2026-12-06 11:49:34` `561368bf` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-12-06 11:49:34` `d870d67b` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
+- `2026-12-06 11:49:34` `99da3c9b` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
