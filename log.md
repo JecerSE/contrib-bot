@@ -1458,3 +1458,4 @@
 - `2026-12-07 13:16:42` `eb6c7461` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
 - `2026-12-07 13:16:42` `3c18b362` “No ideology can absolve a person of the suffering they knowingly inflict.”
 - `2026-12-07 13:16:42` `c5a07aab` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
+- `2026-12-07 13:16:42` `3b5c45eb` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
