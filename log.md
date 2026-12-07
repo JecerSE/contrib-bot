@@ -1436,3 +1436,4 @@
 - `2026-12-07 13:16:41` `6db107a1` “You call it peace because you have never been the one forced to kneel.”
 - `2026-12-07 13:16:41` `4e05e9fa` “You cannot save a person by taking away every choice that makes them human.”
 - `2026-12-07 13:16:41` `947da48d` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
+- `2026-12-07 13:16:41` `b2dee057` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
