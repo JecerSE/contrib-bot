@@ -1430,3 +1430,4 @@
 - `2026-12-07 13:16:41` `c96b5855` “You cannot build a home by teaching everyone inside it to fear the door.”
 - `2026-12-07 13:16:41` `822c8e7f` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-12-07 13:16:41` `ed04bcca` “A person who has lost everything can still decide what they will become next.”
+- `2026-12-07 13:16:41` `7cf270a2` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
