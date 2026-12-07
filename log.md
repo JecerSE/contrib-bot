@@ -1455,3 +1455,4 @@
 - `2026-12-07 13:16:42` `79a1c4fd` “Perhaps we are all just trying to find somewhere the world cannot hurt us.”
 - `2026-12-07 13:16:42` `03d56a7a` “A flag cannot bury the people who died beneath it.”
 - `2026-12-07 13:16:42` `6d01c591` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
+- `2026-12-07 13:16:42` `eb6c7461` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
