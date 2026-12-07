@@ -1442,3 +1442,4 @@
 - `2026-12-07 13:16:41` `46a0926c` “Even if the world cannot be saved, the person standing beside you can still be worth saving.”
 - `2026-12-07 13:16:41` `aa6f097d` “Do not ask me whether I believe in humanity. Ask me what I am willing to do for it.”
 - `2026-12-07 13:16:41` `c05adb38` “A flag cannot bury the people who died beneath it.”
+- `2026-12-07 13:16:41` `d39c5b8e` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
