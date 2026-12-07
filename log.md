@@ -1441,3 +1441,4 @@
 - `2026-12-07 13:16:41` `1ab829e6` “A person who has lost everything can still decide what they will become next.”
 - `2026-12-07 13:16:41` `46a0926c` “Even if the world cannot be saved, the person standing beside you can still be worth saving.”
 - `2026-12-07 13:16:41` `aa6f097d` “Do not ask me whether I believe in humanity. Ask me what I am willing to do for it.”
+- `2026-12-07 13:16:41` `c05adb38` “A flag cannot bury the people who died beneath it.”
