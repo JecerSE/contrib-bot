@@ -1460,3 +1460,4 @@
 - `2026-12-07 13:16:42` `c5a07aab` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
 - `2026-12-07 13:16:42` `3b5c45eb` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
 - `2026-12-07 13:16:42` `937c3dc3` “If you believe your cause is just, you should be willing to question it.”
+- `2026-12-07 13:16:42` `77cb5dd5` “Do not ask me whether I believe in humanity. Ask me what I am willing to do for it.”
