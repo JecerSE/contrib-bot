@@ -1456,3 +1456,4 @@
 - `2026-12-07 13:16:42` `03d56a7a` “A flag cannot bury the people who died beneath it.”
 - `2026-12-07 13:16:42` `6d01c591` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
 - `2026-12-07 13:16:42` `eb6c7461` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
+- `2026-12-07 13:16:42` `3c18b362` “No ideology can absolve a person of the suffering they knowingly inflict.”
