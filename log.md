@@ -1444,3 +1444,4 @@
 - `2026-12-07 13:16:41` `c05adb38` “A flag cannot bury the people who died beneath it.”
 - `2026-12-07 13:16:41` `d39c5b8e` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
 - `2026-12-07 13:16:42` `7eefa695` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
+- `2026-12-07 13:16:42` `43cfab5a` “You cannot undo a tragedy by becoming the next person who causes one.”
