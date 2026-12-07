@@ -1439,3 +1439,4 @@
 - `2026-12-07 13:16:41` `b2dee057` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
 - `2026-12-07 13:16:41` `9addd099` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
 - `2026-12-07 13:16:41` `1ab829e6` “A person who has lost everything can still decide what they will become next.”
+- `2026-12-07 13:16:41` `46a0926c` “Even if the world cannot be saved, the person standing beside you can still be worth saving.”
