@@ -1421,3 +1421,4 @@
 - `2026-12-06 11:49:34` `b4fe5824` “We speak of sacrifice as though suffering automatically makes us righteous.”
 - `2026-12-06 11:49:34` `a059afae` “No ideology can absolve a person of the suffering they knowingly inflict.”
 - `2026-12-07 13:16:41` `5ad736df` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
+- `2026-12-07 13:16:41` `e778b2f2` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
