@@ -1428,3 +1428,4 @@
 - `2026-12-07 13:16:41` `e46da2ed` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
 - `2026-12-07 13:16:41` `cb5651dc` “We speak of sacrifice as though suffering automatically makes us righteous.”
 - `2026-12-07 13:16:41` `c96b5855` “You cannot build a home by teaching everyone inside it to fear the door.”
+- `2026-12-07 13:16:41` `822c8e7f` “The world will always find a reason to wage war. We must find a better reason to end one.”
