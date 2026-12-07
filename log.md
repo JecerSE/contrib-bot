@@ -1434,3 +1434,4 @@
 - `2026-12-07 13:16:41` `9e563821` “A promise made to the dead is meaningless if we abandon the living to keep it.”
 - `2026-12-07 13:16:41` `a0c0c4ba` “No ideology can absolve a person of the suffering they knowingly inflict.”
 - `2026-12-07 13:16:41` `6db107a1` “You call it peace because you have never been the one forced to kneel.”
+- `2026-12-07 13:16:41` `4e05e9fa` “You cannot save a person by taking away every choice that makes them human.”
