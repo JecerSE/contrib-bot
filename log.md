@@ -1453,3 +1453,4 @@
 - `2026-12-07 13:16:42` `b9e32c56` “If mercy is weakness, then perhaps the world has misunderstood strength.”
 - `2026-12-07 13:16:42` `3e4ce1e5` “When the last light disappears, someone must remember that darkness was never the same thing as emptiness.”
 - `2026-12-07 13:16:42` `79a1c4fd` “Perhaps we are all just trying to find somewhere the world cannot hurt us.”
+- `2026-12-07 13:16:42` `03d56a7a` “A flag cannot bury the people who died beneath it.”
