@@ -1467,3 +1467,4 @@
 - `2026-12-07 13:16:42` `8be92968` “We do not fight because we believe we can win. We fight because surrender has already cost us too much.”
 - `2026-12-07 13:16:42` `015d8dd9` “A single act of kindness cannot repair the world, but it can change the world of the person who receives it.”
 - `2026-12-07 13:16:42` `4789434d` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
+- `2026-12-07 13:16:42` `d59a07c5` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
