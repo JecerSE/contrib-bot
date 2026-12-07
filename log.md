@@ -1457,3 +1457,4 @@
 - `2026-12-07 13:16:42` `6d01c591` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
 - `2026-12-07 13:16:42` `eb6c7461` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
 - `2026-12-07 13:16:42` `3c18b362` “No ideology can absolve a person of the suffering they knowingly inflict.”
+- `2026-12-07 13:16:42` `c5a07aab` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
