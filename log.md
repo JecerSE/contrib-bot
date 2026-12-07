@@ -1422,3 +1422,4 @@
 - `2026-12-06 11:49:34` `a059afae` “No ideology can absolve a person of the suffering they knowingly inflict.”
 - `2026-12-07 13:16:41` `5ad736df` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
 - `2026-12-07 13:16:41` `e778b2f2` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
+- `2026-12-07 13:16:41` `379a7f59` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
