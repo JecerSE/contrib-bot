@@ -1446,3 +1446,4 @@
 - `2026-12-07 13:16:42` `7eefa695` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
 - `2026-12-07 13:16:42` `43cfab5a` “You cannot undo a tragedy by becoming the next person who causes one.”
 - `2026-12-07 13:16:42` `3c40cc34` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
+- `2026-12-07 13:16:42` `ed89dcd2` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
