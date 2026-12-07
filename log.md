@@ -1462,3 +1462,4 @@
 - `2026-12-07 13:16:42` `937c3dc3` “If you believe your cause is just, you should be willing to question it.”
 - `2026-12-07 13:16:42` `77cb5dd5` “Do not ask me whether I believe in humanity. Ask me what I am willing to do for it.”
 - `2026-12-07 13:16:42` `900e4946` “You may defeat an army and still lose everything worth defending.”
+- `2026-12-07 13:16:42` `86f6ebc1` “There are wounds that medicine cannot heal and apologies that arrive too late.”
