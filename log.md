@@ -1474,3 +1474,4 @@
 - `2026-12-08 14:20:31` `e7858cb7` “You cannot build a home by teaching everyone inside it to fear the door.”
 - `2026-12-08 14:20:31` `2e3eb557` “A leader's greatest failure is not losing a battle. It is forgetting the people the battle was supposed to protect.”
 - `2026-12-08 14:20:31` `6b3e0b30` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
+- `2026-12-08 14:20:31` `46213386` “A future without suffering may be impossible. A future where suffering is deliberately inflicted is a choice.”
