@@ -1480,3 +1480,4 @@
 - `2026-12-08 14:20:31` `e345e4f7` “Every fallen enemy was someone else's reason to keep going.”
 - `2026-12-08 14:20:31` `c5ce7007` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
 - `2026-12-08 14:20:31` `44ac85e8` “I would rather face an uncertain future with my own choices than a perfect future someone chose for me.”
+- `2026-12-08 14:20:31` `2627c01e` “A child should never have to understand why the world hates them.”
