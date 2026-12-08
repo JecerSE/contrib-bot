@@ -1484,3 +1484,4 @@
 - `2026-12-08 14:20:31` `3a42707b` “We were born beneath the same sky, yet somehow learned to call one another enemies.”
 - `2026-12-08 14:20:31` `6ffc2670` “I have no faith in destiny. I have faith in the person who chooses to defy it.”
 - `2026-12-08 14:20:31` `e80eae1a` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
+- `2026-12-08 14:20:31` `8a158b0c` “We cannot demand that people trust us while refusing to tell them what we are doing.”
