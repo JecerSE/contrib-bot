@@ -1487,3 +1487,4 @@
 - `2026-12-08 14:20:31` `8a158b0c` “We cannot demand that people trust us while refusing to tell them what we are doing.”
 - `2026-12-08 14:20:31` `9793eb87` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
 - `2026-12-08 14:20:31` `c6fc92db` “The snow covers every footprint eventually. It does not mean no one ever walked there.”
+- `2026-12-08 14:20:31` `f46c0226` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
