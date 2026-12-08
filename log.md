@@ -1490,3 +1490,4 @@
 - `2026-12-08 14:20:31` `f46c0226` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
 - `2026-12-08 14:20:31` `9e63d3dc` “There are wounds that medicine cannot heal and apologies that arrive too late.”
 - `2026-12-08 14:20:31` `273be74c` “History remembers the victors. The land remembers everyone.”
+- `2026-12-08 14:20:31` `eddc7ba8` “A promise made to the dead is meaningless if we abandon the living to keep it.”
