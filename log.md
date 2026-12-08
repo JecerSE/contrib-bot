@@ -1476,3 +1476,4 @@
 - `2026-12-08 14:20:31` `6b3e0b30` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
 - `2026-12-08 14:20:31` `46213386` “A future without suffering may be impossible. A future where suffering is deliberately inflicted is a choice.”
 - `2026-12-08 14:20:31` `701d84d6` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
+- `2026-12-08 14:20:31` `a78ef4c7` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
