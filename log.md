@@ -1501,3 +1501,4 @@
 - `2026-12-09 16:35:43` `d83647bb` “When the last light disappears, someone must remember that darkness was never the same thing as emptiness.”
 - `2026-12-09 16:35:43` `697bd345` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
 - `2026-12-09 16:35:43` `463d1613` “A monster is simply a person whose suffering no one bothered to understand.”
+- `2026-12-09 16:35:43` `30dbfcd1` “The cruelest thing about hatred is how easily it convinces us that we are the victims.”
