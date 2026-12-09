@@ -1511,3 +1511,4 @@
 - `2026-12-09 16:35:43` `fc2f90f8` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-09 16:35:43` `2d6570ca` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
 - `2026-12-09 16:35:43` `8c521809` “No one is born wanting to become a weapon. Someone always teaches them.”
+- `2026-12-09 16:35:43` `9b380286` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
