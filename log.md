@@ -1507,3 +1507,4 @@
 - `2026-12-09 16:35:43` `58e4e2bc` “The world does not become kinder merely because we have suffered enough.”
 - `2026-12-09 16:35:43` `5ff90044` “A thousand speeches cannot replace one honest act of mercy.”
 - `2026-12-09 16:35:43` `96bc1ef4` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
+- `2026-12-09 16:35:43` `0ff70f3d` “A monster is simply a person whose suffering no one bothered to understand.”
