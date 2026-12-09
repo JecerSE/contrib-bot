@@ -1513,3 +1513,4 @@
 - `2026-12-09 16:35:43` `8c521809` “No one is born wanting to become a weapon. Someone always teaches them.”
 - `2026-12-09 16:35:43` `9b380286` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
 - `2026-12-09 16:35:43` `41338eb9` “History remembers the victors. The land remembers everyone.”
+- `2026-12-09 16:35:43` `40fc1663` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
