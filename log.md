@@ -1506,3 +1506,4 @@
 - `2026-12-09 16:35:43` `bca27f2a` “We do not fight because we believe we can win. We fight because surrender has already cost us too much.”
 - `2026-12-09 16:35:43` `58e4e2bc` “The world does not become kinder merely because we have suffered enough.”
 - `2026-12-09 16:35:43` `5ff90044` “A thousand speeches cannot replace one honest act of mercy.”
+- `2026-12-09 16:35:43` `96bc1ef4` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
