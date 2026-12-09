@@ -1491,3 +1491,4 @@
 - `2026-12-08 14:20:31` `9e63d3dc` “There are wounds that medicine cannot heal and apologies that arrive too late.”
 - `2026-12-08 14:20:31` `273be74c` “History remembers the victors. The land remembers everyone.”
 - `2026-12-08 14:20:31` `eddc7ba8` “A promise made to the dead is meaningless if we abandon the living to keep it.”
+- `2026-12-09 16:35:43` `1088a05c` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
