@@ -1509,3 +1509,4 @@
 - `2026-12-09 16:35:43` `96bc1ef4` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
 - `2026-12-09 16:35:43` `0ff70f3d` “A monster is simply a person whose suffering no one bothered to understand.”
 - `2026-12-09 16:35:43` `fc2f90f8` “You cannot save everyone. But that does not make the ones you save insignificant.”
+- `2026-12-09 16:35:43` `2d6570ca` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
