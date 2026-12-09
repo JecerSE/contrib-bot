@@ -1494,3 +1494,4 @@
 - `2026-12-09 16:35:43` `1088a05c` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
 - `2026-12-09 16:35:43` `5a54c7e2` “Hope is an unreasonable thing. Perhaps that is precisely why we need it.”
 - `2026-12-09 16:35:43` `7356626d` “You cannot undo a tragedy by becoming the next person who causes one.”
+- `2026-12-09 16:35:43` `5a8a7f7f` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
