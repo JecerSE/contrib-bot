@@ -1523,3 +1523,4 @@
 - `2026-12-10 18:03:43` `10da428d` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
 - `2026-12-10 18:03:43` `8ed0946a` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
 - `2026-12-10 18:03:43` `8e070224` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
+- `2026-12-10 18:03:43` `bfdfd958` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
