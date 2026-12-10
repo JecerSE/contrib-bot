@@ -1519,3 +1519,4 @@
 - `2026-12-10 18:03:43` `5e047ac6` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
 - `2026-12-10 18:03:43` `daea8c88` “The innocent are not protected by good intentions. Someone must stand between them and the world.”
 - `2026-12-10 18:03:43` `5a689ba4` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
+- `2026-12-10 18:03:43` `d32b20fe` “We inherited a broken world. That does not give us permission to break it further.”
