@@ -1525,3 +1525,4 @@
 - `2026-12-10 18:03:43` `8e070224` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
 - `2026-12-10 18:03:43` `bfdfd958` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
 - `2026-12-10 18:03:43` `aa669b2a` “No one is born wanting to become a weapon. Someone always teaches them.”
+- `2026-12-10 18:03:43` `1691e564` “A name is the smallest monument we can give someone who has disappeared.”
