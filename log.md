@@ -1530,3 +1530,4 @@
 - `2026-12-10 18:03:43` `4696bc0b` “I have no answer for why good people suffer. I only know that their suffering should never be treated as ordinary.”
 - `2026-12-10 18:03:43` `49702415` “Every fallen enemy was someone else's reason to keep going.”
 - `2026-12-10 18:03:43` `cc5a2596` “What is a nation worth if its people must disappear for it to survive?”
+- `2026-12-10 18:03:43` `b09ce69c` “The past may explain our hatred, but it cannot excuse what we do with it.”
