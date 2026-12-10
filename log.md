@@ -1522,3 +1522,4 @@
 - `2026-12-10 18:03:43` `d32b20fe` “We inherited a broken world. That does not give us permission to break it further.”
 - `2026-12-10 18:03:43` `10da428d` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
 - `2026-12-10 18:03:43` `8ed0946a` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
+- `2026-12-10 18:03:43` `8e070224` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
