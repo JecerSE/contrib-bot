@@ -1540,3 +1540,4 @@
 - `2026-12-10 18:03:43` `4bd222fb` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
 - `2026-12-10 18:03:43` `b01d5ffd` “A flag cannot bury the people who died beneath it.”
 - `2026-12-10 18:03:43` `6f7fbc19` “We inherited a broken world. That does not give us permission to break it further.”
+- `2026-12-10 18:03:43` `c00a1f40` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
