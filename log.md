@@ -1521,3 +1521,4 @@
 - `2026-12-10 18:03:43` `5a689ba4` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
 - `2026-12-10 18:03:43` `d32b20fe` “We inherited a broken world. That does not give us permission to break it further.”
 - `2026-12-10 18:03:43` `10da428d` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
+- `2026-12-10 18:03:43` `8ed0946a` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
