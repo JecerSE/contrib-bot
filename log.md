@@ -1538,3 +1538,4 @@
 - `2026-12-10 18:03:43` `9bbb8d32` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
 - `2026-12-10 18:03:43` `4c7ca466` “The past may explain our hatred, but it cannot excuse what we do with it.”
 - `2026-12-10 18:03:43` `4bd222fb` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
+- `2026-12-10 18:03:43` `b01d5ffd` “A flag cannot bury the people who died beneath it.”
