@@ -1514,3 +1514,4 @@
 - `2026-12-09 16:35:43` `9b380286` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
 - `2026-12-09 16:35:43` `41338eb9` “History remembers the victors. The land remembers everyone.”
 - `2026-12-09 16:35:43` `40fc1663` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
+- `2026-12-10 18:03:43` `f7d748c3` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
