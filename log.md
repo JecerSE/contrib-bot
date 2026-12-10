@@ -1533,3 +1533,4 @@
 - `2026-12-10 18:03:43` `b09ce69c` “The past may explain our hatred, but it cannot excuse what we do with it.”
 - `2026-12-10 18:03:43` `f4ef01ce` “A hero is often just the person who remained when everyone else found a reason to leave.”
 - `2026-12-10 18:03:43` `f2ece1e0` “I have no faith in destiny. I have faith in the person who chooses to defy it.”
+- `2026-12-10 18:03:43` `0776e9fa` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
