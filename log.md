@@ -1518,3 +1518,4 @@
 - `2026-12-10 18:03:43` `05051200` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
 - `2026-12-10 18:03:43` `5e047ac6` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
 - `2026-12-10 18:03:43` `daea8c88` “The innocent are not protected by good intentions. Someone must stand between them and the world.”
+- `2026-12-10 18:03:43` `5a689ba4` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
