@@ -1536,3 +1536,4 @@
 - `2026-12-10 18:03:43` `0776e9fa` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
 - `2026-12-10 18:03:43` `48c086c9` “The innocent are not protected by good intentions. Someone must stand between them and the world.”
 - `2026-12-10 18:03:43` `9bbb8d32` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
+- `2026-12-10 18:03:43` `4c7ca466` “The past may explain our hatred, but it cannot excuse what we do with it.”
