@@ -1555,3 +1555,4 @@
 - `2026-12-11 19:27:37` `42f4d08d` “Even if the world cannot be saved, the person standing beside you can still be worth saving.”
 - `2026-12-11 19:27:37` `c02cfee7` “History remembers the victors. The land remembers everyone.”
 - `2026-12-11 19:27:37` `89f88a67` “No ideology can absolve a person of the suffering they knowingly inflict.”
+- `2026-12-11 19:27:37` `1bb57420` “Every fallen enemy was someone else's reason to keep going.”
