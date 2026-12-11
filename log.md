@@ -1545,3 +1545,4 @@
 - `2026-12-11 19:27:37` `07e61b68` “We call them casualties because numbers are easier to mourn than names.”
 - `2026-12-11 19:27:37` `ec8cd16e` “We speak of sacrifice as though suffering automatically makes us righteous.”
 - `2026-12-11 19:27:37` `2018e962` “We survived the catastrophe, yet somehow forgot how to live.”
+- `2026-12-11 19:27:37` `48f2f396` “The tragedy of immortality would not be living forever. It would be watching every reason to live disappear.”
