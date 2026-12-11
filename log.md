@@ -1553,3 +1553,4 @@
 - `2026-12-11 19:27:37` `b633a4c0` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
 - `2026-12-11 19:27:37` `8b41190e` “Every revolution begins with a promise. Every revolution must eventually answer for what it becomes.”
 - `2026-12-11 19:27:37` `42f4d08d` “Even if the world cannot be saved, the person standing beside you can still be worth saving.”
+- `2026-12-11 19:27:37` `c02cfee7` “History remembers the victors. The land remembers everyone.”
