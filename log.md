@@ -1558,3 +1558,4 @@
 - `2026-12-11 19:27:37` `1bb57420` “Every fallen enemy was someone else's reason to keep going.”
 - `2026-12-11 19:27:37` `80ba4fee` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
 - `2026-12-11 19:27:37` `6396c31f` “The cruelest thing about hatred is how easily it convinces us that we are the victims.”
+- `2026-12-11 19:27:37` `178f64b1` “You cannot save everyone. But that does not make the ones you save insignificant.”
