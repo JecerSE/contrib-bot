@@ -1560,3 +1560,4 @@
 - `2026-12-11 19:27:37` `6396c31f` “The cruelest thing about hatred is how easily it convinces us that we are the victims.”
 - `2026-12-11 19:27:37` `178f64b1` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-11 19:27:37` `1ff02749` “The world will always find a reason to wage war. We must find a better reason to end one.”
+- `2026-12-11 19:27:37` `f87c9200` “No one is born wanting to become a weapon. Someone always teaches them.”
