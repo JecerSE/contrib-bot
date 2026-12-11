@@ -1550,3 +1550,4 @@
 - `2026-12-11 19:27:37` `49e99bfe` “We speak of sacrifice as though suffering automatically makes us righteous.”
 - `2026-12-11 19:27:37` `3432e054` “No one is born wanting to become a weapon. Someone always teaches them.”
 - `2026-12-11 19:27:37` `9b8eac73` “Even if the world cannot be saved, the person standing beside you can still be worth saving.”
+- `2026-12-11 19:27:37` `b633a4c0` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
