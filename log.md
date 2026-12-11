@@ -1544,3 +1544,4 @@
 - `2026-12-11 19:27:37` `982b6646` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
 - `2026-12-11 19:27:37` `07e61b68` “We call them casualties because numbers are easier to mourn than names.”
 - `2026-12-11 19:27:37` `ec8cd16e` “We speak of sacrifice as though suffering automatically makes us righteous.”
+- `2026-12-11 19:27:37` `2018e962` “We survived the catastrophe, yet somehow forgot how to live.”
