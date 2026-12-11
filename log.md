@@ -1561,3 +1561,4 @@
 - `2026-12-11 19:27:37` `178f64b1` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-11 19:27:37` `1ff02749` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-12-11 19:27:37` `f87c9200` “No one is born wanting to become a weapon. Someone always teaches them.”
+- `2026-12-11 19:27:37` `b3edd781` “What is a nation worth if its people must disappear for it to survive?”
