@@ -1562,3 +1562,4 @@
 - `2026-12-11 19:27:37` `1ff02749` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-12-11 19:27:37` `f87c9200` “No one is born wanting to become a weapon. Someone always teaches them.”
 - `2026-12-11 19:27:37` `b3edd781` “What is a nation worth if its people must disappear for it to survive?”
+- `2026-12-11 19:27:37` `94fe30a8` “There are wounds that medicine cannot heal and apologies that arrive too late.”
