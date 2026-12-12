@@ -1573,3 +1573,4 @@
 - `2026-12-12 18:05:40` `ca5269c0` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
 - `2026-12-12 18:05:40` `76d3455d` “We are not innocent merely because our enemies are cruel.”
 - `2026-12-12 18:05:40` `ca1513a9` “Even now, after everything, I still want to believe that people can choose differently.”
+- `2026-12-12 18:05:40` `7e796dc4` “The cruelest chains are those we convince ourselves we deserve.”
