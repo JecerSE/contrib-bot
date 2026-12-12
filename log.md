@@ -1571,3 +1571,4 @@
 - `2026-12-12 18:05:39` `b28148af` “I would rather face an uncertain future with my own choices than a perfect future someone chose for me.”
 - `2026-12-12 18:05:39` `0bf80b61` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
 - `2026-12-12 18:05:40` `ca5269c0` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
+- `2026-12-12 18:05:40` `76d3455d` “We are not innocent merely because our enemies are cruel.”
