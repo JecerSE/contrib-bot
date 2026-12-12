@@ -1600,3 +1600,4 @@
 - `2026-12-12 18:05:40` `97f43c11` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
 - `2026-12-12 18:05:40` `103a81e0` “The cruelest thing about hatred is how easily it convinces us that we are the victims.”
 - `2026-12-12 18:05:40` `9b76e36d` “You cannot save everyone. But that does not make the ones you save insignificant.”
+- `2026-12-12 18:05:40` `241c5aac` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
