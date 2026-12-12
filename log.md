@@ -1601,3 +1601,4 @@
 - `2026-12-12 18:05:40` `103a81e0` “The cruelest thing about hatred is how easily it convinces us that we are the victims.”
 - `2026-12-12 18:05:40` `9b76e36d` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-12 18:05:40` `241c5aac` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
+- `2026-12-12 18:05:40` `e24d1045` “Sometimes the bravest thing a warrior can do is put down their weapon.”
