@@ -1578,3 +1578,4 @@
 - `2026-12-12 18:05:40` `57da73a0` “You cannot build a home by teaching everyone inside it to fear the door.”
 - `2026-12-12 18:05:40` `0faa3d93` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
 - `2026-12-12 18:05:40` `84f5043c` “A name is the smallest monument we can give someone who has disappeared.”
+- `2026-12-12 18:05:40` `43116f5d` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
