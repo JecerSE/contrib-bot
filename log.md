@@ -1575,3 +1575,4 @@
 - `2026-12-12 18:05:40` `ca1513a9` “Even now, after everything, I still want to believe that people can choose differently.”
 - `2026-12-12 18:05:40` `7e796dc4` “The cruelest chains are those we convince ourselves we deserve.”
 - `2026-12-12 18:05:40` `83a96e37` “I used to think justice meant making the guilty suffer. Now I wonder whether it means preventing another innocent person from suffering.”
+- `2026-12-12 18:05:40` `57da73a0` “You cannot build a home by teaching everyone inside it to fear the door.”
