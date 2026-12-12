@@ -1587,3 +1587,4 @@
 - `2026-12-12 18:05:40` `a27b51f5` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
 - `2026-12-12 18:05:40` `183f72ec` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
 - `2026-12-12 18:05:40` `90749445` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
+- `2026-12-12 18:05:40` `15f89b77` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
