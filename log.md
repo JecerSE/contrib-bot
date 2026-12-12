@@ -1594,3 +1594,4 @@
 - `2026-12-12 18:05:40` `eff4303e` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
 - `2026-12-12 18:05:40` `61bde9df` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
 - `2026-12-12 18:05:40` `82316c91` “No ideology can absolve a person of the suffering they knowingly inflict.”
+- `2026-12-12 18:05:40` `f01939fd` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
