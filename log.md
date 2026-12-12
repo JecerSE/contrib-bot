@@ -1567,3 +1567,4 @@
 - `2026-12-12 18:05:39` `15db6288` “Even now, after everything, I still want to believe that people can choose differently.”
 - `2026-12-12 18:05:39` `f1db1984` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-12 18:05:39` `97211836` “I have no faith in destiny. I have faith in the person who chooses to defy it.”
+- `2026-12-12 18:05:39` `f9a37084` “A hero is often just the person who remained when everyone else found a reason to leave.”
