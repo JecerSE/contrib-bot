@@ -1564,3 +1564,4 @@
 - `2026-12-11 19:27:37` `b3edd781` “What is a nation worth if its people must disappear for it to survive?”
 - `2026-12-11 19:27:37` `94fe30a8` “There are wounds that medicine cannot heal and apologies that arrive too late.”
 - `2026-12-12 18:05:39` `84e32f8a` “A future without suffering may be impossible. A future where suffering is deliberately inflicted is a choice.”
+- `2026-12-12 18:05:39` `15db6288` “Even now, after everything, I still want to believe that people can choose differently.”
