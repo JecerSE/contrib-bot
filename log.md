@@ -1580,3 +1580,4 @@
 - `2026-12-12 18:05:40` `84f5043c` “A name is the smallest monument we can give someone who has disappeared.”
 - `2026-12-12 18:05:40` `43116f5d` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
 - `2026-12-12 18:05:40` `4cdee9d7` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
+- `2026-12-12 18:05:40` `5cd28617` “The future is not innocent simply because it has not happened yet.”
