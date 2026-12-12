@@ -1569,3 +1569,4 @@
 - `2026-12-12 18:05:39` `97211836` “I have no faith in destiny. I have faith in the person who chooses to defy it.”
 - `2026-12-12 18:05:39` `f9a37084` “A hero is often just the person who remained when everyone else found a reason to leave.”
 - `2026-12-12 18:05:39` `b28148af` “I would rather face an uncertain future with my own choices than a perfect future someone chose for me.”
+- `2026-12-12 18:05:39` `0bf80b61` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
