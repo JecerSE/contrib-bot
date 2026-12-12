@@ -1590,3 +1590,4 @@
 - `2026-12-12 18:05:40` `15f89b77` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
 - `2026-12-12 18:05:40` `927ff7a4` “The future is not innocent simply because it has not happened yet.”
 - `2026-12-12 18:05:40` `1acd13b3` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
+- `2026-12-12 18:05:40` `8e468951` “We were born beneath the same sky, yet somehow learned to call one another enemies.”
