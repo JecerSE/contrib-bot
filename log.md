@@ -1583,3 +1583,4 @@
 - `2026-12-12 18:05:40` `5cd28617` “The future is not innocent simply because it has not happened yet.”
 - `2026-12-12 18:05:40` `95715688` “What is a nation worth if its people must disappear for it to survive?”
 - `2026-12-12 18:05:40` `372b7fa1` “The most dangerous lie is the one that makes cruelty feel necessary.”
+- `2026-12-12 18:05:40` `c5e74789` “A promise made to the dead is meaningless if we abandon the living to keep it.”
