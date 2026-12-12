@@ -1596,3 +1596,4 @@
 - `2026-12-12 18:05:40` `82316c91` “No ideology can absolve a person of the suffering they knowingly inflict.”
 - `2026-12-12 18:05:40` `f01939fd` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
 - `2026-12-12 18:05:40` `a9a7b19d` “Sometimes the bravest thing a warrior can do is put down their weapon.”
+- `2026-12-12 18:05:40` `f4ee78f0` “We speak of sacrifice as though suffering automatically makes us righteous.”
