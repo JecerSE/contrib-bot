@@ -1597,3 +1597,4 @@
 - `2026-12-12 18:05:40` `f01939fd` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
 - `2026-12-12 18:05:40` `a9a7b19d` “Sometimes the bravest thing a warrior can do is put down their weapon.”
 - `2026-12-12 18:05:40` `f4ee78f0` “We speak of sacrifice as though suffering automatically makes us righteous.”
+- `2026-12-12 18:05:40` `97f43c11` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
