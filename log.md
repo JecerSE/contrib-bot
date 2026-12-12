@@ -1585,3 +1585,4 @@
 - `2026-12-12 18:05:40` `372b7fa1` “The most dangerous lie is the one that makes cruelty feel necessary.”
 - `2026-12-12 18:05:40` `c5e74789` “A promise made to the dead is meaningless if we abandon the living to keep it.”
 - `2026-12-12 18:05:40` `a27b51f5` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
+- `2026-12-12 18:05:40` `183f72ec` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
