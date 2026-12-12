@@ -1604,3 +1604,4 @@
 - `2026-12-12 18:05:40` `e24d1045` “Sometimes the bravest thing a warrior can do is put down their weapon.”
 - `2026-12-12 18:05:40` `4c3d2a7e` “The tragedy of immortality would not be living forever. It would be watching every reason to live disappear.”
 - `2026-12-12 18:05:40` `2db5ab6c` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
+- `2026-12-12 18:05:40` `35fb5c6e` “Hope is an unreasonable thing. Perhaps that is precisely why we need it.”
