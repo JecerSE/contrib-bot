@@ -1612,3 +1612,4 @@
 - `2026-12-13 17:33:34` `48a59fc0` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
 - `2026-12-13 17:33:34` `69d76564` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
 - `2026-12-13 17:33:34` `aa610159` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
+- `2026-12-13 17:33:34` `7ec6924d` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
