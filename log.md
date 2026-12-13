@@ -1613,3 +1613,4 @@
 - `2026-12-13 17:33:34` `69d76564` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
 - `2026-12-13 17:33:34` `aa610159` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
 - `2026-12-13 17:33:34` `7ec6924d` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
+- `2026-12-13 17:33:34` `9df6bd62` “If mercy is weakness, then perhaps the world has misunderstood strength.”
