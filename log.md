@@ -1624,3 +1624,4 @@
 - `2026-12-13 17:33:35` `f25762b7` “There is a difference between enduring suffering and convincing yourself that suffering is all you deserve.”
 - `2026-12-13 17:33:35` `319293d6` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
 - `2026-12-13 17:33:35` `90741bcf` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
+- `2026-12-13 17:33:35` `41eaea7e` “You cannot undo a tragedy by becoming the next person who causes one.”
