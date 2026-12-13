@@ -1609,3 +1609,4 @@
 - `2026-12-12 18:05:40` `6b0f0c6d` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
 - `2026-12-13 17:33:34` `85a8e8f0` “I have no faith in destiny. I have faith in the person who chooses to defy it.”
 - `2026-12-13 17:33:34` `6818bed7` “Sometimes the bravest thing a warrior can do is put down their weapon.”
+- `2026-12-13 17:33:34` `48a59fc0` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
