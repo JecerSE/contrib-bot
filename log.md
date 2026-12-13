@@ -1626,3 +1626,4 @@
 - `2026-12-13 17:33:35` `90741bcf` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
 - `2026-12-13 17:33:35` `41eaea7e` “You cannot undo a tragedy by becoming the next person who causes one.”
 - `2026-12-13 17:33:35` `f654f9e8` “There is a difference between enduring suffering and convincing yourself that suffering is all you deserve.”
+- `2026-12-13 17:33:35` `1190b053` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
