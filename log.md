@@ -1632,3 +1632,4 @@
 - `2026-12-13 17:33:35` `e780be01` “The innocent are not protected by good intentions. Someone must stand between them and the world.”
 - `2026-12-13 17:33:35` `6381a9a3` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
 - `2026-12-13 17:33:35` `da12a71e` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
+- `2026-12-13 17:33:35` `dfe63071` “We do not fight because we believe we can win. We fight because surrender has already cost us too much.”
