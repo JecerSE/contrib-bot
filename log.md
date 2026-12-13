@@ -1614,3 +1614,4 @@
 - `2026-12-13 17:33:34` `aa610159` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
 - `2026-12-13 17:33:34` `7ec6924d` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
 - `2026-12-13 17:33:34` `9df6bd62` “If mercy is weakness, then perhaps the world has misunderstood strength.”
+- `2026-12-13 17:33:34` `fe1e5584` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
