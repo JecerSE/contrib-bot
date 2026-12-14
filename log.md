@@ -1652,3 +1652,4 @@
 - `2026-12-14 19:06:08` `e282e087` “We survived the catastrophe, yet somehow forgot how to live.”
 - `2026-12-14 19:06:08` `8c29435e` “The cruelest thing about hatred is how easily it convinces us that we are the victims.”
 - `2026-12-14 19:06:08` `1dd6e61f` “You cannot save everyone. But that does not make the ones you save insignificant.”
+- `2026-12-14 19:06:08` `c81bfc12` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
