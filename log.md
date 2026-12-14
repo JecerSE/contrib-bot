@@ -1645,3 +1645,4 @@
 - `2026-12-14 19:06:08` `059642d7` “We speak of sacrifice as though suffering automatically makes us righteous.”
 - `2026-12-14 19:06:08` `92dea4bd` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
 - `2026-12-14 19:06:08` `5e957685` “I have no answer for why good people suffer. I only know that their suffering should never be treated as ordinary.”
+- `2026-12-14 19:06:08` `f2d8f3cf` “No ideology can absolve a person of the suffering they knowingly inflict.”
