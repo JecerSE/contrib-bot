@@ -1647,3 +1647,4 @@
 - `2026-12-14 19:06:08` `5e957685` “I have no answer for why good people suffer. I only know that their suffering should never be treated as ordinary.”
 - `2026-12-14 19:06:08` `f2d8f3cf` “No ideology can absolve a person of the suffering they knowingly inflict.”
 - `2026-12-14 19:06:08` `3ffb85a5` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
+- `2026-12-14 19:06:08` `107f25aa` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
