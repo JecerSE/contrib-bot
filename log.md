@@ -1668,3 +1668,4 @@
 - `2026-12-14 19:06:08` `a3c64e9f` “Sometimes the bravest thing a warrior can do is put down their weapon.”
 - `2026-12-14 19:06:08` `94105131` “Hope is an unreasonable thing. Perhaps that is precisely why we need it.”
 - `2026-12-14 19:06:08` `94bea938` “Do not mistake my silence for acceptance. Some wounds have simply exhausted their words.”
+- `2026-12-14 19:06:08` `e6e54c83` “Every fallen enemy was someone else's reason to keep going.”
