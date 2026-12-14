@@ -1635,3 +1635,4 @@
 - `2026-12-13 17:33:35` `dfe63071` “We do not fight because we believe we can win. We fight because surrender has already cost us too much.”
 - `2026-12-14 19:06:08` `f4c6fe91` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-12-14 19:06:08` `298350ce` “Sometimes the bravest thing a warrior can do is put down their weapon.”
+- `2026-12-14 19:06:08` `691ee732` “The future is not innocent simply because it has not happened yet.”
