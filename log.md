@@ -1641,3 +1641,4 @@
 - `2026-12-14 19:06:08` `08a78b6b` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
 - `2026-12-14 19:06:08` `329b8964` “A hero is often just the person who remained when everyone else found a reason to leave.”
 - `2026-12-14 19:06:08` `854bc44a` “A name is the smallest monument we can give someone who has disappeared.”
+- `2026-12-14 19:06:08` `2cb38ec6` “We survived the catastrophe, yet somehow forgot how to live.”
