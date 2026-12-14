@@ -1640,3 +1640,4 @@
 - `2026-12-14 19:06:08` `bcc5e79c` “I do not need the world to forgive me. I need it to stop making the same mistakes.”
 - `2026-12-14 19:06:08` `08a78b6b` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
 - `2026-12-14 19:06:08` `329b8964` “A hero is often just the person who remained when everyone else found a reason to leave.”
+- `2026-12-14 19:06:08` `854bc44a` “A name is the smallest monument we can give someone who has disappeared.”
