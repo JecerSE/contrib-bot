@@ -1654,3 +1654,4 @@
 - `2026-12-14 19:06:08` `1dd6e61f` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-14 19:06:08` `c81bfc12` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
 - `2026-12-14 19:06:08` `519d391f` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
+- `2026-12-14 19:06:08` `e7f9eb46` “A hero is often just the person who remained when everyone else found a reason to leave.”
