@@ -1656,3 +1656,4 @@
 - `2026-12-14 19:06:08` `519d391f` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
 - `2026-12-14 19:06:08` `e7f9eb46` “A hero is often just the person who remained when everyone else found a reason to leave.”
 - `2026-12-14 19:06:08` `df880bf9` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
+- `2026-12-14 19:06:08` `e91bbfc6` “When the last light disappears, someone must remember that darkness was never the same thing as emptiness.”
