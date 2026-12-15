@@ -1677,3 +1677,4 @@
 - `2026-12-15 22:59:19` `3211b8a0` “We do not owe the past our obedience. We owe the future our honesty.”
 - `2026-12-15 22:59:19` `f2fe63a6` “Hope is an unreasonable thing. Perhaps that is precisely why we need it.”
 - `2026-12-15 22:59:19` `52708eab` “We survived the catastrophe, yet somehow forgot how to live.”
+- `2026-12-15 22:59:19` `d30cc575` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
