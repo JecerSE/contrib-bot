@@ -1693,3 +1693,4 @@
 - `2026-12-15 22:59:20` `25652d83` “We are not innocent merely because our enemies are cruel.”
 - `2026-12-15 22:59:20` `a77138d7` “We inherited a broken world. That does not give us permission to break it further.”
 - `2026-12-15 22:59:20` `746d535d` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
+- `2026-12-15 22:59:20` `6f445691` “The world calls us dangerous because it is easier than admitting what made us this way.”
