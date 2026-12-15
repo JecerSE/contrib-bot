@@ -1676,3 +1676,4 @@
 - `2026-12-15 22:59:19` `da91f330` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-15 22:59:19` `3211b8a0` “We do not owe the past our obedience. We owe the future our honesty.”
 - `2026-12-15 22:59:19` `f2fe63a6` “Hope is an unreasonable thing. Perhaps that is precisely why we need it.”
+- `2026-12-15 22:59:19` `52708eab` “We survived the catastrophe, yet somehow forgot how to live.”
