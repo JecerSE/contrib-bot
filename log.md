@@ -1683,3 +1683,4 @@
 - `2026-12-15 22:59:19` `9fb3aa09` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
 - `2026-12-15 22:59:19` `acd5eb96` “The tragedy of immortality would not be living forever. It would be watching every reason to live disappear.”
 - `2026-12-15 22:59:20` `0263ae06` “When everyone demands that you choose a side, refusing to hate can become its own kind of resistance.”
+- `2026-12-15 22:59:20` `25903874` “There are wounds that medicine cannot heal and apologies that arrive too late.”
