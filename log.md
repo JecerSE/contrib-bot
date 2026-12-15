@@ -1672,3 +1672,4 @@
 - `2026-12-15 22:59:19` `a306599a` “When the last light disappears, someone must remember that darkness was never the same thing as emptiness.”
 - `2026-12-15 22:59:19` `65203096` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
 - `2026-12-15 22:59:19` `deaefcd8` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
+- `2026-12-15 22:59:19` `7404c8ff` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
