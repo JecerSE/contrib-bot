@@ -1674,3 +1674,4 @@
 - `2026-12-15 22:59:19` `deaefcd8` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
 - `2026-12-15 22:59:19` `7404c8ff` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
 - `2026-12-15 22:59:19` `da91f330` “You cannot save everyone. But that does not make the ones you save insignificant.”
+- `2026-12-15 22:59:19` `3211b8a0` “We do not owe the past our obedience. We owe the future our honesty.”
