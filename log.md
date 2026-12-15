@@ -1679,3 +1679,4 @@
 - `2026-12-15 22:59:19` `52708eab` “We survived the catastrophe, yet somehow forgot how to live.”
 - `2026-12-15 22:59:19` `d30cc575` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
 - `2026-12-15 22:59:19` `3b5978a5` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
+- `2026-12-15 22:59:19` `ecafc49e` “We do not owe the past our obedience. We owe the future our honesty.”
