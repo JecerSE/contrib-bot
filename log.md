@@ -1690,3 +1690,4 @@
 - `2026-12-15 22:59:20` `86ed453f` “The world does not become kinder merely because we have suffered enough.”
 - `2026-12-15 22:59:20` `1053b8f5` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
 - `2026-12-15 22:59:20` `b95fda82` “Do not mistake my silence for acceptance. Some wounds have simply exhausted their words.”
+- `2026-12-15 22:59:20` `25652d83` “We are not innocent merely because our enemies are cruel.”
