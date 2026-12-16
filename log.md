@@ -1702,3 +1702,4 @@
 - `2026-12-16 14:18:02` `400bbcde` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
 - `2026-12-16 14:18:02` `3abab2ed` “We do not owe the past our obedience. We owe the future our honesty.”
 - `2026-12-16 14:18:02` `5291893c` “There is a difference between enduring suffering and convincing yourself that suffering is all you deserve.”
+- `2026-12-16 14:18:02` `a72daf2d` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
