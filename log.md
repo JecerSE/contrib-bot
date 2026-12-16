@@ -1719,3 +1719,4 @@
 - `2026-12-16 14:18:03` `825ef45c` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
 - `2026-12-16 14:18:03` `f0e41338` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
 - `2026-12-16 14:18:03` `f92f575e` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
+- `2026-12-16 14:18:03` `4ee86658` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
