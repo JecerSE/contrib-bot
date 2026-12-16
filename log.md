@@ -1701,3 +1701,4 @@
 - `2026-12-16 14:18:02` `aff6f2f6` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
 - `2026-12-16 14:18:02` `400bbcde` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
 - `2026-12-16 14:18:02` `3abab2ed` “We do not owe the past our obedience. We owe the future our honesty.”
+- `2026-12-16 14:18:02` `5291893c` “There is a difference between enduring suffering and convincing yourself that suffering is all you deserve.”
