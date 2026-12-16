@@ -1723,3 +1723,4 @@
 - `2026-12-16 14:18:03` `858c5f54` “The world calls us dangerous because it is easier than admitting what made us this way.”
 - `2026-12-16 14:18:03` `2f98e262` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
 - `2026-12-16 14:18:03` `fc99470e` “A single act of kindness cannot repair the world, but it can change the world of the person who receives it.”
+- `2026-12-16 14:18:03` `3739c2e6` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
