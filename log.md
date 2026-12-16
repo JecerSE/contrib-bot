@@ -1713,3 +1713,4 @@
 - `2026-12-16 14:18:02` `0066e623` “A leader's greatest failure is not losing a battle. It is forgetting the people the battle was supposed to protect.”
 - `2026-12-16 14:18:02` `70c40e4c` “If tomorrow must be built upon our graves, then let tomorrow at least be worth living in.”
 - `2026-12-16 14:18:02` `c2daaf8a` “I do not need the world to forgive me. I need it to stop making the same mistakes.”
+- `2026-12-16 14:18:02` `c77a384b` “A hero is often just the person who remained when everyone else found a reason to leave.”
