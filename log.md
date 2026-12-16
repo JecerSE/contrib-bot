@@ -1728,3 +1728,4 @@
 - `2026-12-16 14:18:03` `0ddb65db` “A child should never have to understand why the world hates them.”
 - `2026-12-16 14:18:03` `c82f51e8` “You may defeat an army and still lose everything worth defending.”
 - `2026-12-16 14:18:03` `e025146f` “We do not owe the past our obedience. We owe the future our honesty.”
+- `2026-12-16 14:18:03` `02aa5c1d` “There is no glory in war for those who must live with its consequences.”
