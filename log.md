@@ -1717,3 +1717,4 @@
 - `2026-12-16 14:18:03` `e3928130` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
 - `2026-12-16 14:18:03` `2dada1dd` “When everyone demands that you choose a side, refusing to hate can become its own kind of resistance.”
 - `2026-12-16 14:18:03` `825ef45c` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
+- `2026-12-16 14:18:03` `f0e41338` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
