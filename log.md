@@ -1703,3 +1703,4 @@
 - `2026-12-16 14:18:02` `3abab2ed` “We do not owe the past our obedience. We owe the future our honesty.”
 - `2026-12-16 14:18:02` `5291893c` “There is a difference between enduring suffering and convincing yourself that suffering is all you deserve.”
 - `2026-12-16 14:18:02` `a72daf2d` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
+- `2026-12-16 14:18:02` `e9021e6f` “A leader's greatest failure is not losing a battle. It is forgetting the people the battle was supposed to protect.”
