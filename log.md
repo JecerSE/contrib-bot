@@ -1698,3 +1698,4 @@
 - `2026-12-15 22:59:20` `ec25c897` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
 - `2026-12-15 22:59:20` `690e0780` “Hope is an unreasonable thing. Perhaps that is precisely why we need it.”
 - `2026-12-15 22:59:20` `0a6c6d5f` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
+- `2026-12-16 14:18:02` `aff6f2f6` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
