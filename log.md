@@ -1726,3 +1726,4 @@
 - `2026-12-16 14:18:03` `3739c2e6` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
 - `2026-12-16 14:18:03` `ac8bc2a3` “You cannot undo a tragedy by becoming the next person who causes one.”
 - `2026-12-16 14:18:03` `0ddb65db` “A child should never have to understand why the world hates them.”
+- `2026-12-16 14:18:03` `c82f51e8` “You may defeat an army and still lose everything worth defending.”
