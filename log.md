@@ -1732,3 +1732,4 @@
 - `2026-12-16 14:18:03` `2d0a16e7` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
 - `2026-12-16 14:18:03` `9d7d251b` “A promise made to the dead is meaningless if we abandon the living to keep it.”
 - `2026-12-16 14:18:03` `82b957b0` “A person who has lost everything can still decide what they will become next.”
+- `2026-12-16 14:18:03` `c1280e96` “Do not mistake my silence for acceptance. Some wounds have simply exhausted their words.”
