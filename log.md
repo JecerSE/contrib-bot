@@ -1720,3 +1720,4 @@
 - `2026-12-16 14:18:03` `f0e41338` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
 - `2026-12-16 14:18:03` `f92f575e` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
 - `2026-12-16 14:18:03` `4ee86658` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
+- `2026-12-16 14:18:03` `858c5f54` “The world calls us dangerous because it is easier than admitting what made us this way.”
