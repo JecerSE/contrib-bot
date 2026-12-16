@@ -1735,3 +1735,4 @@
 - `2026-12-16 14:18:03` `c1280e96` “Do not mistake my silence for acceptance. Some wounds have simply exhausted their words.”
 - `2026-12-16 14:18:03` `7d6ae9c6` “Even if the world cannot be saved, the person standing beside you can still be worth saving.”
 - `2026-12-16 14:18:03` `09604115` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
+- `2026-12-16 14:18:03` `0861474c` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
