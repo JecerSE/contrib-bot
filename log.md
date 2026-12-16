@@ -1716,3 +1716,4 @@
 - `2026-12-16 14:18:02` `c77a384b` “A hero is often just the person who remained when everyone else found a reason to leave.”
 - `2026-12-16 14:18:03` `e3928130` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
 - `2026-12-16 14:18:03` `2dada1dd` “When everyone demands that you choose a side, refusing to hate can become its own kind of resistance.”
+- `2026-12-16 14:18:03` `825ef45c` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
