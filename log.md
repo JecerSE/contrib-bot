@@ -1710,3 +1710,4 @@
 - `2026-12-16 14:18:02` `aa08cb2f` “Even if the world cannot be saved, the person standing beside you can still be worth saving.”
 - `2026-12-16 14:18:02` `b5f7dd89` “The snow covers every footprint eventually. It does not mean no one ever walked there.”
 - `2026-12-16 14:18:02` `a72db7cb` “The innocent are not protected by good intentions. Someone must stand between them and the world.”
+- `2026-12-16 14:18:02` `0066e623` “A leader's greatest failure is not losing a battle. It is forgetting the people the battle was supposed to protect.”
