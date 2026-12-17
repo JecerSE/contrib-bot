@@ -1774,3 +1774,4 @@
 - `2026-12-17 09:44:17` `4f713f7b` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
 - `2026-12-17 09:44:17` `5674b443` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
 - `2026-12-17 09:44:17` `8f6357fa` “A person who has lost everything can still decide what they will become next.”
+- `2026-12-17 09:44:17` `6ce87f4a` “We call them casualties because numbers are easier to mourn than names.”
