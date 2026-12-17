@@ -1742,3 +1742,4 @@
 - `2026-12-16 14:18:03` `4544005b` “I used to think justice meant making the guilty suffer. Now I wonder whether it means preventing another innocent person from suffering.”
 - `2026-12-16 14:18:03` `7bb5aa1d` “Do not mistake my silence for acceptance. Some wounds have simply exhausted their words.”
 - `2026-12-16 14:18:03` `919a11f6` “I would rather face an uncertain future with my own choices than a perfect future someone chose for me.”
+- `2026-12-17 09:44:16` `539b2954` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
