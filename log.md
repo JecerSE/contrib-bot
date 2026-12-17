@@ -1759,3 +1759,4 @@
 - `2026-12-17 09:44:17` `1417d9d0` “The world calls us dangerous because it is easier than admitting what made us this way.”
 - `2026-12-17 09:44:17` `14f8c39a` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
 - `2026-12-17 09:44:17` `024b5e32` “I have no answer for why good people suffer. I only know that their suffering should never be treated as ordinary.”
+- `2026-12-17 09:44:17` `a28061aa` “You may defeat an army and still lose everything worth defending.”
