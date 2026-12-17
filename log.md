@@ -1749,3 +1749,4 @@
 - `2026-12-17 09:44:17` `21671dae` “The world does not become kinder merely because we have suffered enough.”
 - `2026-12-17 09:44:17` `4bc1161c` “The past is not a prison unless we keep rebuilding its walls.”
 - `2026-12-17 09:44:17` `f5a5b805` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
+- `2026-12-17 09:44:17` `bc84ab6a` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
