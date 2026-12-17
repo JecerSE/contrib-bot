@@ -1745,3 +1745,4 @@
 - `2026-12-17 09:44:16` `539b2954` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
 - `2026-12-17 09:44:16` `ee4fef91` “A promise made to the dead is meaningless if we abandon the living to keep it.”
 - `2026-12-17 09:44:17` `f009d73a` “I remember every face I failed to save. That is why I cannot afford to stop.”
+- `2026-12-17 09:44:17` `55c5c60b` “The world calls us dangerous because it is easier than admitting what made us this way.”
