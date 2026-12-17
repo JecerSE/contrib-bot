@@ -1775,3 +1775,4 @@
 - `2026-12-17 09:44:17` `5674b443` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
 - `2026-12-17 09:44:17` `8f6357fa` “A person who has lost everything can still decide what they will become next.”
 - `2026-12-17 09:44:17` `6ce87f4a` “We call them casualties because numbers are easier to mourn than names.”
+- `2026-12-17 09:44:17` `6f9fa5ad` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
