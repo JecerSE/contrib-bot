@@ -1770,3 +1770,4 @@
 - `2026-12-17 09:44:17` `fd6722ed` “Even now, after everything, I still want to believe that people can choose differently.”
 - `2026-12-17 09:44:17` `e2610925` “You cannot build a home by teaching everyone inside it to fear the door.”
 - `2026-12-17 09:44:17` `5389c722` “We call them casualties because numbers are easier to mourn than names.”
+- `2026-12-17 09:44:17` `4725fff1` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
