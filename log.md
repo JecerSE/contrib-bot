@@ -1764,3 +1764,4 @@
 - `2026-12-17 09:44:17` `a1e7afae` “A monster is simply a person whose suffering no one bothered to understand.”
 - `2026-12-17 09:44:17` `85bad54e` “The innocent are not protected by good intentions. Someone must stand between them and the world.”
 - `2026-12-17 09:44:17` `21e2c15f` “A flag cannot bury the people who died beneath it.”
+- `2026-12-17 09:44:17` `3a98388a` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
