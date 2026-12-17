@@ -1746,3 +1746,4 @@
 - `2026-12-17 09:44:16` `ee4fef91` “A promise made to the dead is meaningless if we abandon the living to keep it.”
 - `2026-12-17 09:44:17` `f009d73a` “I remember every face I failed to save. That is why I cannot afford to stop.”
 - `2026-12-17 09:44:17` `55c5c60b` “The world calls us dangerous because it is easier than admitting what made us this way.”
+- `2026-12-17 09:44:17` `21671dae` “The world does not become kinder merely because we have suffered enough.”
