@@ -1748,3 +1748,4 @@
 - `2026-12-17 09:44:17` `55c5c60b` “The world calls us dangerous because it is easier than admitting what made us this way.”
 - `2026-12-17 09:44:17` `21671dae` “The world does not become kinder merely because we have suffered enough.”
 - `2026-12-17 09:44:17` `4bc1161c` “The past is not a prison unless we keep rebuilding its walls.”
+- `2026-12-17 09:44:17` `f5a5b805` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
