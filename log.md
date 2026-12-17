@@ -1768,3 +1768,4 @@
 - `2026-12-17 09:44:17` `2095005f` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
 - `2026-12-17 09:44:17` `e7a6a7ae` “We were born beneath the same sky, yet somehow learned to call one another enemies.”
 - `2026-12-17 09:44:17` `fd6722ed` “Even now, after everything, I still want to believe that people can choose differently.”
+- `2026-12-17 09:44:17` `e2610925` “You cannot build a home by teaching everyone inside it to fear the door.”
