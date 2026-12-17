@@ -1776,3 +1776,4 @@
 - `2026-12-17 09:44:17` `8f6357fa` “A person who has lost everything can still decide what they will become next.”
 - `2026-12-17 09:44:17` `6ce87f4a` “We call them casualties because numbers are easier to mourn than names.”
 - `2026-12-17 09:44:17` `6f9fa5ad` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
+- `2026-12-17 09:44:17` `9d945f07` “The tragedy of immortality would not be living forever. It would be watching every reason to live disappear.”
