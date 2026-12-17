@@ -1751,3 +1751,4 @@
 - `2026-12-17 09:44:17` `f5a5b805` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
 - `2026-12-17 09:44:17` `bc84ab6a` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
 - `2026-12-17 09:44:17` `5743f34e` “Even now, after everything, I still want to believe that people can choose differently.”
+- `2026-12-17 09:44:17` `9d17adef` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
