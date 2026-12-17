@@ -1761,3 +1761,4 @@
 - `2026-12-17 09:44:17` `024b5e32` “I have no answer for why good people suffer. I only know that their suffering should never be treated as ordinary.”
 - `2026-12-17 09:44:17` `a28061aa` “You may defeat an army and still lose everything worth defending.”
 - `2026-12-17 09:44:17` `941f8237` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
+- `2026-12-17 09:44:17` `a1e7afae` “A monster is simply a person whose suffering no one bothered to understand.”
