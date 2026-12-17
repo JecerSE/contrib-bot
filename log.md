@@ -1771,3 +1771,4 @@
 - `2026-12-17 09:44:17` `e2610925` “You cannot build a home by teaching everyone inside it to fear the door.”
 - `2026-12-17 09:44:17` `5389c722` “We call them casualties because numbers are easier to mourn than names.”
 - `2026-12-17 09:44:17` `4725fff1` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
+- `2026-12-17 09:44:17` `4f713f7b` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
