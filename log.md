@@ -1744,3 +1744,4 @@
 - `2026-12-16 14:18:03` `919a11f6` “I would rather face an uncertain future with my own choices than a perfect future someone chose for me.”
 - `2026-12-17 09:44:16` `539b2954` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
 - `2026-12-17 09:44:16` `ee4fef91` “A promise made to the dead is meaningless if we abandon the living to keep it.”
+- `2026-12-17 09:44:17` `f009d73a` “I remember every face I failed to save. That is why I cannot afford to stop.”
