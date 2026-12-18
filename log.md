@@ -1779,3 +1779,4 @@
 - `2026-12-17 09:44:17` `9d945f07` “The tragedy of immortality would not be living forever. It would be watching every reason to live disappear.”
 - `2026-12-18 09:30:49` `c9a03d9a` “There is no glory in war for those who must live with its consequences.”
 - `2026-12-18 09:30:49` `deb2d377` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
+- `2026-12-18 09:30:49` `87d875c2` “A monster is simply a person whose suffering no one bothered to understand.”
