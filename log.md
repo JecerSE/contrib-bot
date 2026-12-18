@@ -1781,3 +1781,4 @@
 - `2026-12-18 09:30:49` `deb2d377` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
 - `2026-12-18 09:30:49` `87d875c2` “A monster is simply a person whose suffering no one bothered to understand.”
 - `2026-12-18 09:30:49` `ab1d5006` “If mercy is weakness, then perhaps the world has misunderstood strength.”
+- `2026-12-18 09:30:49` `7ae9e8f1` “The cruelest chains are those we convince ourselves we deserve.”
