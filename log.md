@@ -1785,3 +1785,4 @@
 - `2026-12-19 09:08:47` `7c458469` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
 - `2026-12-19 09:08:47` `d88c5536` “We do not owe the past our obedience. We owe the future our honesty.”
 - `2026-12-19 09:08:47` `0cf8dc99` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
+- `2026-12-19 09:08:47` `320f23d3` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
