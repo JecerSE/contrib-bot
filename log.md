@@ -1787,3 +1787,4 @@
 - `2026-12-19 09:08:47` `0cf8dc99` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
 - `2026-12-19 09:08:47` `320f23d3` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
 - `2026-12-19 09:08:48` `1a685825` “If you must hate someone, at least have the courage to look them in the eyes.”
+- `2026-12-19 09:08:48` `1519c7b8` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
