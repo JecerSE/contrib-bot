@@ -1788,3 +1788,4 @@
 - `2026-12-19 09:08:47` `320f23d3` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
 - `2026-12-19 09:08:48` `1a685825` “If you must hate someone, at least have the courage to look them in the eyes.”
 - `2026-12-19 09:08:48` `1519c7b8` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
+- `2026-12-19 09:08:48` `8a6b6972` “I used to think justice meant making the guilty suffer. Now I wonder whether it means preventing another innocent person from suffering.”
