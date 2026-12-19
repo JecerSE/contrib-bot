@@ -1792,3 +1792,4 @@
 - `2026-12-19 09:08:48` `10f318ad` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
 - `2026-12-19 09:08:48` `74cf6797` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
 - `2026-12-19 09:08:48` `a7bf2659` “I would rather face an uncertain future with my own choices than a perfect future someone chose for me.”
+- `2026-12-19 09:08:48` `0e1ead8b` “The past may explain our hatred, but it cannot excuse what we do with it.”
