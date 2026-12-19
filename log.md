@@ -1790,3 +1790,4 @@
 - `2026-12-19 09:08:48` `1519c7b8` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
 - `2026-12-19 09:08:48` `8a6b6972` “I used to think justice meant making the guilty suffer. Now I wonder whether it means preventing another innocent person from suffering.”
 - `2026-12-19 09:08:48` `10f318ad` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
+- `2026-12-19 09:08:48` `74cf6797` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
