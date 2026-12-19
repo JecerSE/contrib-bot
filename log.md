@@ -1782,3 +1782,4 @@
 - `2026-12-18 09:30:49` `87d875c2` “A monster is simply a person whose suffering no one bothered to understand.”
 - `2026-12-18 09:30:49` `ab1d5006` “If mercy is weakness, then perhaps the world has misunderstood strength.”
 - `2026-12-18 09:30:49` `7ae9e8f1` “The cruelest chains are those we convince ourselves we deserve.”
+- `2026-12-19 09:08:47` `7c458469` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
