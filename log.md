@@ -1795,3 +1795,4 @@
 - `2026-12-19 09:08:48` `0e1ead8b` “The past may explain our hatred, but it cannot excuse what we do with it.”
 - `2026-12-19 09:08:48` `ec2137b8` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
 - `2026-12-19 09:08:48` `d8d26669` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
+- `2026-12-19 09:08:48` `d4a9203d` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
