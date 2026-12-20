@@ -1800,3 +1800,4 @@
 - `2026-12-19 09:08:48` `a6b414ec` “We speak of sacrifice as though suffering automatically makes us righteous.”
 - `2026-12-20 09:17:55` `9775bdf5` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
 - `2026-12-20 09:17:55` `c4dc7d88` “The people who speak most confidently of sacrifice are rarely the ones asked to make it.”
+- `2026-12-20 09:17:55` `d2ac8093` “If you must hate someone, at least have the courage to look them in the eyes.”
