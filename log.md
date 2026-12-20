@@ -1803,3 +1803,4 @@
 - `2026-12-20 09:17:55` `d2ac8093` “If you must hate someone, at least have the courage to look them in the eyes.”
 - `2026-12-20 09:17:55` `b5cddabd` “The world calls us dangerous because it is easier than admitting what made us this way.”
 - `2026-12-20 09:17:55` `4ca27d18` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
+- `2026-12-20 09:17:55` `772074b5` “A child should never have to understand why the world hates them.”
