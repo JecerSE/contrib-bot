@@ -1798,3 +1798,4 @@
 - `2026-12-19 09:08:48` `d4a9203d` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
 - `2026-12-19 09:08:48` `1424264d` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
 - `2026-12-19 09:08:48` `a6b414ec` “We speak of sacrifice as though suffering automatically makes us righteous.”
+- `2026-12-20 09:17:55` `9775bdf5` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
