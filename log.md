@@ -1810,3 +1810,4 @@
 - `2026-12-21 10:29:03` `858d05c0` “We call it the cost of progress when we do not want to admit who paid the price.”
 - `2026-12-21 10:29:03` `920e6e6d` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
 - `2026-12-21 10:29:03` `ca4d3224` “You cannot build a home by teaching everyone inside it to fear the door.”
+- `2026-12-21 10:29:03` `369faeac` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
