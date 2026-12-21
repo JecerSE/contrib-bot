@@ -1808,3 +1808,4 @@
 - `2026-12-21 10:29:03` `0cf274c2` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
 - `2026-12-21 10:29:03` `b3deba36` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-21 10:29:03` `858d05c0` “We call it the cost of progress when we do not want to admit who paid the price.”
+- `2026-12-21 10:29:03` `920e6e6d` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
