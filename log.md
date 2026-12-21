@@ -1817,3 +1817,4 @@
 - `2026-12-21 10:29:03` `6d54417f` “If you must hate someone, at least have the courage to look them in the eyes.”
 - `2026-12-21 10:29:03` `78a75721` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
 - `2026-12-21 10:29:03` `ea9d3c52` “We call them casualties because numbers are easier to mourn than names.”
+- `2026-12-21 10:29:03` `d477fc27` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
