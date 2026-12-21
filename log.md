@@ -1819,3 +1819,4 @@
 - `2026-12-21 10:29:03` `ea9d3c52` “We call them casualties because numbers are easier to mourn than names.”
 - `2026-12-21 10:29:03` `d477fc27` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
 - `2026-12-21 10:29:03` `1a4726a5` “A child should never have to understand why the world hates them.”
+- `2026-12-21 10:29:03` `bc95d813` “If you must hate someone, at least have the courage to look them in the eyes.”
