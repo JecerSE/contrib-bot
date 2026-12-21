@@ -1809,3 +1809,4 @@
 - `2026-12-21 10:29:03` `b3deba36` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-21 10:29:03` `858d05c0` “We call it the cost of progress when we do not want to admit who paid the price.”
 - `2026-12-21 10:29:03` `920e6e6d` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
+- `2026-12-21 10:29:03` `ca4d3224` “You cannot build a home by teaching everyone inside it to fear the door.”
