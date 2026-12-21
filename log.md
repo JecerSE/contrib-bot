@@ -1807,3 +1807,4 @@
 - `2026-12-21 10:29:03` `177f1355` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
 - `2026-12-21 10:29:03` `0cf274c2` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
 - `2026-12-21 10:29:03` `b3deba36` “You cannot save everyone. But that does not make the ones you save insignificant.”
+- `2026-12-21 10:29:03` `858d05c0` “We call it the cost of progress when we do not want to admit who paid the price.”
