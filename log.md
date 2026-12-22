@@ -1842,3 +1842,4 @@
 - `2026-12-22 10:07:29` `b5caa241` “We are not innocent merely because our enemies are cruel.”
 - `2026-12-22 10:07:29` `e924302b` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
 - `2026-12-22 10:07:29` `54d58c07` “Sometimes the bravest thing a warrior can do is put down their weapon.”
+- `2026-12-22 10:07:29` `45ec6722` “You cannot build a home by teaching everyone inside it to fear the door.”
