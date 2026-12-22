@@ -1829,3 +1829,4 @@
 - `2026-12-22 10:07:29` `6f1bd3d9` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
 - `2026-12-22 10:07:29` `833228a1` “We were born beneath the same sky, yet somehow learned to call one another enemies.”
 - `2026-12-22 10:07:29` `338bb84a` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
+- `2026-12-22 10:07:29` `a21178dc` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
