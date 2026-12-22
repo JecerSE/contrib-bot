@@ -1825,3 +1825,4 @@
 - `2026-12-21 10:29:03` `99be5757` “Every revolution begins with a promise. Every revolution must eventually answer for what it becomes.”
 - `2026-12-21 10:29:04` `a1ff6bfc` “The strongest walls are often built by those who are most afraid.”
 - `2026-12-21 10:29:04` `f1c229bb` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
+- `2026-12-22 10:07:29` `32ee11bd` “A future without suffering may be impossible. A future where suffering is deliberately inflicted is a choice.”
