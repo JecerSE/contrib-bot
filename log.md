@@ -1843,3 +1843,4 @@
 - `2026-12-22 10:07:29` `e924302b` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
 - `2026-12-22 10:07:29` `54d58c07` “Sometimes the bravest thing a warrior can do is put down their weapon.”
 - `2026-12-22 10:07:29` `45ec6722` “You cannot build a home by teaching everyone inside it to fear the door.”
+- `2026-12-22 10:07:29` `d1ea18a6` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
