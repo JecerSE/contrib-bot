@@ -1841,3 +1841,4 @@
 - `2026-12-22 10:07:29` `0a96ea91` “A person who has lost everything can still decide what they will become next.”
 - `2026-12-22 10:07:29` `b5caa241` “We are not innocent merely because our enemies are cruel.”
 - `2026-12-22 10:07:29` `e924302b` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
+- `2026-12-22 10:07:29` `54d58c07` “Sometimes the bravest thing a warrior can do is put down their weapon.”
