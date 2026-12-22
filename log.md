@@ -1848,3 +1848,4 @@
 - `2026-12-22 10:07:29` `a78c37e1` “We survived the catastrophe, yet somehow forgot how to live.”
 - `2026-12-22 10:07:29` `9debd84a` “We call them casualties because numbers are easier to mourn than names.”
 - `2026-12-22 10:07:29` `dd705f11` “Every revolution begins with a promise. Every revolution must eventually answer for what it becomes.”
+- `2026-12-22 10:07:29` `07512659` “You may defeat an army and still lose everything worth defending.”
