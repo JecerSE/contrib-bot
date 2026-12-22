@@ -1840,3 +1840,4 @@
 - `2026-12-22 10:07:29` `248cd1a6` “The snow covers every footprint eventually. It does not mean no one ever walked there.”
 - `2026-12-22 10:07:29` `0a96ea91` “A person who has lost everything can still decide what they will become next.”
 - `2026-12-22 10:07:29` `b5caa241` “We are not innocent merely because our enemies are cruel.”
+- `2026-12-22 10:07:29` `e924302b` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
