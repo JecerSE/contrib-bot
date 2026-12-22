@@ -1826,3 +1826,4 @@
 - `2026-12-21 10:29:04` `a1ff6bfc` “The strongest walls are often built by those who are most afraid.”
 - `2026-12-21 10:29:04` `f1c229bb` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
 - `2026-12-22 10:07:29` `32ee11bd` “A future without suffering may be impossible. A future where suffering is deliberately inflicted is a choice.”
+- `2026-12-22 10:07:29` `6f1bd3d9` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
