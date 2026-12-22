@@ -1846,3 +1846,4 @@
 - `2026-12-22 10:07:29` `d1ea18a6` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
 - `2026-12-22 10:07:29` `4c1cab50` “We survived the catastrophe, yet somehow forgot how to live.”
 - `2026-12-22 10:07:29` `a78c37e1` “We survived the catastrophe, yet somehow forgot how to live.”
+- `2026-12-22 10:07:29` `9debd84a` “We call them casualties because numbers are easier to mourn than names.”
