@@ -1862,3 +1862,4 @@
 - `2026-12-23 09:54:59` `a0505df8` “Perhaps we are all just trying to find somewhere the world cannot hurt us.”
 - `2026-12-23 09:54:59` `32597e97` “A leader's greatest failure is not losing a battle. It is forgetting the people the battle was supposed to protect.”
 - `2026-12-23 09:54:59` `9257354c` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
+- `2026-12-23 09:54:59` `a610e3a8` “You cannot save a person by taking away every choice that makes them human.”
