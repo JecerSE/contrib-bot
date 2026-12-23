@@ -1864,3 +1864,4 @@
 - `2026-12-23 09:54:59` `9257354c` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
 - `2026-12-23 09:54:59` `a610e3a8` “You cannot save a person by taking away every choice that makes them human.”
 - `2026-12-23 09:54:59` `e1de7f7d` “If you must hate someone, at least have the courage to look them in the eyes.”
+- `2026-12-23 09:54:59` `8953709a` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
