@@ -1876,3 +1876,4 @@
 - `2026-12-23 09:54:59` `2c2af6b7` “Even a dying civilization leaves someone behind who remembers how to plant a seed.”
 - `2026-12-23 09:54:59` `36390250` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
 - `2026-12-23 09:54:59` `06fb16b4` “A name is the smallest monument we can give someone who has disappeared.”
+- `2026-12-23 09:54:59` `cc04804b` “A monster is simply a person whose suffering no one bothered to understand.”
