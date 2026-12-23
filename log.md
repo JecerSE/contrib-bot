@@ -1872,3 +1872,4 @@
 - `2026-12-23 09:54:59` `c1296b55` “There are wounds that medicine cannot heal and apologies that arrive too late.”
 - `2026-12-23 09:54:59` `cb33c0a9` “There is no glory in war for those who must live with its consequences.”
 - `2026-12-23 09:54:59` `22a1adf3` “A child should never have to understand why the world hates them.”
+- `2026-12-23 09:54:59` `a48038fe` “No ideology can absolve a person of the suffering they knowingly inflict.”
