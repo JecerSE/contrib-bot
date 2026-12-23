@@ -1859,3 +1859,4 @@
 - `2026-12-23 09:54:59` `fa3697e0` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
 - `2026-12-23 09:54:59` `8a47c16f` “Even now, after everything, I still want to believe that people can choose differently.”
 - `2026-12-23 09:54:59` `279078dc` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
+- `2026-12-23 09:54:59` `a0505df8` “Perhaps we are all just trying to find somewhere the world cannot hurt us.”
