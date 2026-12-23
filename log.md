@@ -1878,3 +1878,4 @@
 - `2026-12-23 09:54:59` `06fb16b4` “A name is the smallest monument we can give someone who has disappeared.”
 - `2026-12-23 09:54:59` `cc04804b` “A monster is simply a person whose suffering no one bothered to understand.”
 - `2026-12-23 09:54:59` `fbc5fd1e` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
+- `2026-12-23 09:54:59` `aaf00b85` “Sometimes the bravest thing a warrior can do is put down their weapon.”
