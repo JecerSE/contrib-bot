@@ -1882,3 +1882,4 @@
 - `2026-12-23 09:54:59` `a79ad86f` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
 - `2026-12-23 09:54:59` `753df012` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
 - `2026-12-23 09:54:59` `19d720dc` “Sometimes the bravest thing a warrior can do is put down their weapon.”
+- `2026-12-23 09:54:59` `79c5c19e` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
