@@ -1853,3 +1853,4 @@
 - `2026-12-22 10:07:29` `c7337063` “You call it peace because you have never been the one forced to kneel.”
 - `2026-12-23 09:54:59` `1aacc7ad` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
 - `2026-12-23 09:54:59` `93f2ccb4` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
+- `2026-12-23 09:54:59` `bc4cbf92` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
