@@ -1880,3 +1880,4 @@
 - `2026-12-23 09:54:59` `fbc5fd1e` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
 - `2026-12-23 09:54:59` `aaf00b85` “Sometimes the bravest thing a warrior can do is put down their weapon.”
 - `2026-12-23 09:54:59` `a79ad86f` “Doctor, how many lives must be sacrificed before victory becomes indistinguishable from defeat?”
+- `2026-12-23 09:54:59` `753df012` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
