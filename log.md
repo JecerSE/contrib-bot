@@ -1891,3 +1891,4 @@
 - `2026-12-23 09:54:59` `e5d166b1` “A single act of kindness cannot repair the world, but it can change the world of the person who receives it.”
 - `2026-12-23 09:54:59` `00f29c5b` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
 - `2026-12-23 09:54:59` `c0fe4ceb` “We cannot demand that people trust us while refusing to tell them what we are doing.”
+- `2026-12-23 09:54:59` `cc2a1c89` “The most dangerous lie is the one that makes cruelty feel necessary.”
