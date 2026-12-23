@@ -1884,3 +1884,4 @@
 - `2026-12-23 09:54:59` `19d720dc` “Sometimes the bravest thing a warrior can do is put down their weapon.”
 - `2026-12-23 09:54:59` `79c5c19e` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
 - `2026-12-23 09:54:59` `b7ce15d3` “A thousand speeches cannot replace one honest act of mercy.”
+- `2026-12-23 09:54:59` `6d4a030c` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
