@@ -1869,3 +1869,4 @@
 - `2026-12-23 09:54:59` `da5c9350` “If tomorrow must be built upon our graves, then let tomorrow at least be worth living in.”
 - `2026-12-23 09:54:59` `9ca853cc` “No one is born wanting to become a weapon. Someone always teaches them.”
 - `2026-12-23 09:54:59` `410268df` “No one is born wanting to become a weapon. Someone always teaches them.”
+- `2026-12-23 09:54:59` `c1296b55` “There are wounds that medicine cannot heal and apologies that arrive too late.”
