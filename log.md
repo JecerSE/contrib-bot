@@ -1856,3 +1856,4 @@
 - `2026-12-23 09:54:59` `bc4cbf92` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
 - `2026-12-23 09:54:59` `66ff2f3e` “You may defeat an army and still lose everything worth defending.”
 - `2026-12-23 09:54:59` `678e2e58` “A name is the smallest monument we can give someone who has disappeared.”
+- `2026-12-23 09:54:59` `fa3697e0` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
