@@ -1889,3 +1889,4 @@
 - `2026-12-23 09:54:59` `56b8ce5d` “The cruelest chains are those we convince ourselves we deserve.”
 - `2026-12-23 09:54:59` `18ab5591` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-12-23 09:54:59` `e5d166b1` “A single act of kindness cannot repair the world, but it can change the world of the person who receives it.”
+- `2026-12-23 09:54:59` `00f29c5b` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
