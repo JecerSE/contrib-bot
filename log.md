@@ -1851,3 +1851,4 @@
 - `2026-12-22 10:07:29` `07512659` “You may defeat an army and still lose everything worth defending.”
 - `2026-12-22 10:07:29` `6613b634` “Perhaps we are all just trying to find somewhere the world cannot hurt us.”
 - `2026-12-22 10:07:29` `c7337063` “You call it peace because you have never been the one forced to kneel.”
+- `2026-12-23 09:54:59` `1aacc7ad` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
