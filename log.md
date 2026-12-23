@@ -1854,3 +1854,4 @@
 - `2026-12-23 09:54:59` `1aacc7ad` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
 - `2026-12-23 09:54:59` `93f2ccb4` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
 - `2026-12-23 09:54:59` `bc4cbf92` “We cannot return to the people we were before the war. We can only decide whether the war gets to define us.”
+- `2026-12-23 09:54:59` `66ff2f3e` “You may defeat an army and still lose everything worth defending.”
