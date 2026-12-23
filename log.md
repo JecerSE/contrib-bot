@@ -1886,3 +1886,4 @@
 - `2026-12-23 09:54:59` `b7ce15d3` “A thousand speeches cannot replace one honest act of mercy.”
 - `2026-12-23 09:54:59` `6d4a030c` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
 - `2026-12-23 09:54:59` `f0f8bce8` “No one is born wanting to become a weapon. Someone always teaches them.”
+- `2026-12-23 09:54:59` `56b8ce5d` “The cruelest chains are those we convince ourselves we deserve.”
