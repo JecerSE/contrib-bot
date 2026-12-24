@@ -1893,3 +1893,4 @@
 - `2026-12-23 09:54:59` `c0fe4ceb` “We cannot demand that people trust us while refusing to tell them what we are doing.”
 - `2026-12-23 09:54:59` `cc2a1c89` “The most dangerous lie is the one that makes cruelty feel necessary.”
 - `2026-12-23 09:54:59` `a6fdae2d` “The past is not a prison unless we keep rebuilding its walls.”
+- `2026-12-24 10:16:18` `c56744b1` “Sometimes the bravest thing a warrior can do is put down their weapon.”
