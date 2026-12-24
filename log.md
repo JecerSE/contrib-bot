@@ -1897,3 +1897,4 @@
 - `2026-12-24 10:16:18` `50e8d6ca` “You cannot save a person by taking away every choice that makes them human.”
 - `2026-12-24 10:16:18` `8b369b27` “When everyone demands that you choose a side, refusing to hate can become its own kind of resistance.”
 - `2026-12-24 10:16:18` `2d5b4711` “You cannot build a home by teaching everyone inside it to fear the door.”
+- `2026-12-24 10:16:18` `d7817164` “We speak of sacrifice as though suffering automatically makes us righteous.”
