@@ -1901,3 +1901,4 @@
 - `2026-12-24 10:16:18` `fab5aaac` “Do not mistake my silence for acceptance. Some wounds have simply exhausted their words.”
 - `2026-12-24 10:16:18` `8f336946` “I do not need the world to forgive me. I need it to stop making the same mistakes.”
 - `2026-12-24 10:16:18` `9e5a26eb` “There is no glory in war for those who must live with its consequences.”
+- `2026-12-24 10:16:18` `8bf3cf21` “There is no glory in war for those who must live with its consequences.”
