@@ -1921,3 +1921,4 @@
 - `2026-12-25 10:25:47` `14c558a2` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
 - `2026-12-25 10:25:47` `f6becda0` “A child should never have to understand why the world hates them.”
 - `2026-12-25 10:25:47` `6e62bd38` “I used to think justice meant making the guilty suffer. Now I wonder whether it means preventing another innocent person from suffering.”
+- `2026-12-25 10:25:47` `5ffecf9d` “There is a difference between enduring suffering and convincing yourself that suffering is all you deserve.”
