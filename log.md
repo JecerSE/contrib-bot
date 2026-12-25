@@ -1910,3 +1910,4 @@
 - `2026-12-25 10:25:47` `8730ab44` “We inherited a broken world. That does not give us permission to break it further.”
 - `2026-12-25 10:25:47` `e81fc609` “The most dangerous lie is the one that makes cruelty feel necessary.”
 - `2026-12-25 10:25:47` `73994a31` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
+- `2026-12-25 10:25:47` `d6e3f2be` “There is a difference between enduring suffering and convincing yourself that suffering is all you deserve.”
