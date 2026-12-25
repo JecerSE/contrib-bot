@@ -1912,3 +1912,4 @@
 - `2026-12-25 10:25:47` `73994a31` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
 - `2026-12-25 10:25:47` `d6e3f2be` “There is a difference between enduring suffering and convincing yourself that suffering is all you deserve.”
 - `2026-12-25 10:25:47` `91f71954` “I have no answer for why good people suffer. I only know that their suffering should never be treated as ordinary.”
+- `2026-12-25 10:25:47` `b622ec02` “The world does not become kinder merely because we have suffered enough.”
