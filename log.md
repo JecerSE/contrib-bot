@@ -1924,3 +1924,4 @@
 - `2026-12-25 10:25:47` `5ffecf9d` “There is a difference between enduring suffering and convincing yourself that suffering is all you deserve.”
 - `2026-12-25 10:25:47` `3cc9d31d` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
 - `2026-12-25 10:25:47` `f00ae5ea` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
+- `2026-12-25 10:25:47` `5ead1cbb` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
