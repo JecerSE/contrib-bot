@@ -1930,3 +1930,4 @@
 - `2026-12-26 09:52:38` `a673de25` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
 - `2026-12-26 09:52:38` `e581013a` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
 - `2026-12-26 09:52:38` `98e09067` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
+- `2026-12-26 09:52:38` `8bfed768` “Perhaps forgiveness is not forgetting what happened, but refusing to let it happen again.”
