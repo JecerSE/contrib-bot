@@ -1938,3 +1938,4 @@
 - `2026-12-26 09:52:38` `01ce25f8` “The cruelest thing about hatred is how easily it convinces us that we are the victims.”
 - `2026-12-26 09:52:38` `f965a9a8` “We call it the cost of progress when we do not want to admit who paid the price.”
 - `2026-12-26 09:52:38` `4a4dc2e0` “The dead may be beyond our reach, but the living are still our responsibility.”
+- `2026-12-26 09:52:38` `4a1a49f6` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
