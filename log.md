@@ -1936,3 +1936,4 @@
 - `2026-12-26 09:52:38` `59ff2179` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
 - `2026-12-26 09:52:38` `d78675a8` “The strongest walls are often built by those who are most afraid.”
 - `2026-12-26 09:52:38` `01ce25f8` “The cruelest thing about hatred is how easily it convinces us that we are the victims.”
+- `2026-12-26 09:52:38` `f965a9a8` “We call it the cost of progress when we do not want to admit who paid the price.”
