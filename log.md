@@ -1940,3 +1940,4 @@
 - `2026-12-26 09:52:38` `4a4dc2e0` “The dead may be beyond our reach, but the living are still our responsibility.”
 - `2026-12-26 09:52:38` `4a1a49f6` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
 - `2026-12-26 09:52:38` `1f84f956` “The innocent are not protected by good intentions. Someone must stand between them and the world.”
+- `2026-12-26 09:52:38` `8033b851` “No one is born wanting to become a weapon. Someone always teaches them.”
