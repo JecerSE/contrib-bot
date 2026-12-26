@@ -1946,3 +1946,4 @@
 - `2026-12-26 09:52:38` `63fdea41` “Every revolution begins with a promise. Every revolution must eventually answer for what it becomes.”
 - `2026-12-26 09:52:38` `f5bb1de2` “Hope is an unreasonable thing. Perhaps that is precisely why we need it.”
 - `2026-12-26 09:52:38` `9632eb57` “A future without suffering may be impossible. A future where suffering is deliberately inflicted is a choice.”
+- `2026-12-26 09:52:38` `15f36856` “I would rather be betrayed by someone I trusted than become someone who trusts no one.”
