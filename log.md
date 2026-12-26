@@ -1932,3 +1932,4 @@
 - `2026-12-26 09:52:38` `98e09067` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
 - `2026-12-26 09:52:38` `8bfed768` “Perhaps forgiveness is not forgetting what happened, but refusing to let it happen again.”
 - `2026-12-26 09:52:38` `c5510ebe` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
+- `2026-12-26 09:52:38` `a45b0bde` “The world calls us dangerous because it is easier than admitting what made us this way.”
