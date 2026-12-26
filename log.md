@@ -1927,3 +1927,4 @@
 - `2026-12-25 10:25:47` `5ead1cbb` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
 - `2026-12-26 09:52:38` `5c822d73` “There are wounds that medicine cannot heal and apologies that arrive too late.”
 - `2026-12-26 09:52:38` `a5f005ff` “You may defeat an army and still lose everything worth defending.”
+- `2026-12-26 09:52:38` `a673de25` “The weak do not need the powerful to pity them. They need the powerful to stop making them weak.”
