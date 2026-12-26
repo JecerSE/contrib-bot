@@ -1934,3 +1934,4 @@
 - `2026-12-26 09:52:38` `c5510ebe` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
 - `2026-12-26 09:52:38` `a45b0bde` “The world calls us dangerous because it is easier than admitting what made us this way.”
 - `2026-12-26 09:52:38` `59ff2179` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
+- `2026-12-26 09:52:38` `d78675a8` “The strongest walls are often built by those who are most afraid.”
