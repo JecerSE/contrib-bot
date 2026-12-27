@@ -1963,3 +1963,4 @@
 - `2026-12-27 10:12:37` `4f1007f4` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
 - `2026-12-27 10:12:37` `68087dfd` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
 - `2026-12-27 10:12:37` `797b9107` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
+- `2026-12-27 10:12:37` `58e595f1` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
