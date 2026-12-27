@@ -1958,3 +1958,4 @@
 - `2026-12-27 10:12:37` `3c3cb8b2` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
 - `2026-12-27 10:12:37` `b83631ca` “Every fallen enemy was someone else's reason to keep going.”
 - `2026-12-27 10:12:37` `d710a59d` “We do not owe the past our obedience. We owe the future our honesty.”
+- `2026-12-27 10:12:37` `cdca1fcf` “Even now, after everything, I still want to believe that people can choose differently.”
