@@ -1974,3 +1974,4 @@
 - `2026-12-27 10:12:37` `9ae111d8` “A name is the smallest monument we can give someone who has disappeared.”
 - `2026-12-27 10:12:37` `97fe7c45` “Doctor, when this is all over, let us build a world where no one has to ask whether they deserve to live.”
 - `2026-12-27 10:12:37` `543790ae` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
+- `2026-12-27 10:12:38` `3630ddcb` “You cannot build a home by teaching everyone inside it to fear the door.”
