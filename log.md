@@ -1978,3 +1978,4 @@
 - `2026-12-27 10:12:38` `944947f2` “A person who has lost everything can still decide what they will become next.”
 - `2026-12-27 10:12:38` `d20e7a14` “History remembers the victors. The land remembers everyone.”
 - `2026-12-27 10:12:38` `e9d40dda` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
+- `2026-12-27 10:12:38` `025559d7` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
