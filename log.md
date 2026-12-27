@@ -1970,3 +1970,4 @@
 - `2026-12-27 10:12:37` `9e7dc6f1` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
 - `2026-12-27 10:12:37` `6b95e100` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
 - `2026-12-27 10:12:37` `532ca254` “The world calls us dangerous because it is easier than admitting what made us this way.”
+- `2026-12-27 10:12:37` `ddda22ac` “I used to think justice meant making the guilty suffer. Now I wonder whether it means preventing another innocent person from suffering.”
