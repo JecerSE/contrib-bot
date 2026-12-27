@@ -1960,3 +1960,4 @@
 - `2026-12-27 10:12:37` `d710a59d` “We do not owe the past our obedience. We owe the future our honesty.”
 - `2026-12-27 10:12:37` `cdca1fcf` “Even now, after everything, I still want to believe that people can choose differently.”
 - `2026-12-27 10:12:37` `992b60bb` “We were born beneath the same sky, yet somehow learned to call one another enemies.”
+- `2026-12-27 10:12:37` `4f1007f4` “There is no greater cruelty than teaching a child that hatred is the only language the world understands.”
