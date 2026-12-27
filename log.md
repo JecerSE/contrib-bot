@@ -1965,3 +1965,4 @@
 - `2026-12-27 10:12:37` `797b9107` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
 - `2026-12-27 10:12:37` `58e595f1` “The dead do not ask for revenge. It is the living who refuse to let them rest.”
 - `2026-12-27 10:12:37` `4d370b7a` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
+- `2026-12-27 10:12:37` `8b139eb6` “There is a difference between enduring suffering and convincing yourself that suffering is all you deserve.”
