@@ -1981,3 +1981,4 @@
 - `2026-12-27 10:12:38` `025559d7` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
 - `2026-12-27 10:12:38` `4caf7857` “History remembers the victors. The land remembers everyone.”
 - `2026-12-27 10:12:38` `349f186d` “You may defeat an army and still lose everything worth defending.”
+- `2026-12-27 10:12:38` `994af6ee` “You may defeat an army and still lose everything worth defending.”
