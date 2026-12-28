@@ -2004,3 +2004,4 @@
 - `2026-12-28 11:22:46` `b1475daa` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
 - `2026-12-28 11:22:46` `cf632b76` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-12-28 11:22:46` `2f68dc65` “I would rather face an uncertain future with my own choices than a perfect future someone chose for me.”
+- `2026-12-28 11:22:46` `bdcb0b25` “We do not owe the past our obedience. We owe the future our honesty.”
