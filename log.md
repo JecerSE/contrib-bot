@@ -1997,3 +1997,4 @@
 - `2026-12-28 11:22:46` `55837862` “Perhaps we are all just trying to find somewhere the world cannot hurt us.”
 - `2026-12-28 11:22:46` `507a82ce` “A name is the smallest monument we can give someone who has disappeared.”
 - `2026-12-28 11:22:46` `a0c7dd82` “Sometimes the bravest thing a warrior can do is put down their weapon.”
+- `2026-12-28 11:22:46` `7239c4cf` “The strongest walls are often built by those who are most afraid.”
