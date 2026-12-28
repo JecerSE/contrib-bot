@@ -2008,3 +2008,4 @@
 - `2026-12-28 11:22:46` `fc7c6ca7` “The world will always find a reason to wage war. We must find a better reason to end one.”
 - `2026-12-28 11:22:46` `3e0fca00` “A monster is simply a person whose suffering no one bothered to understand.”
 - `2026-12-28 11:22:46` `2a20d82f` “No one is born wanting to become a weapon. Someone always teaches them.”
+- `2026-12-28 11:22:46` `2ae382f8` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
