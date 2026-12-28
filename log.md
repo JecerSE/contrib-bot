@@ -2002,3 +2002,4 @@
 - `2026-12-28 11:22:46` `5f53c707` “We call them casualties because numbers are easier to mourn than names.”
 - `2026-12-28 11:22:46` `6d191e9b` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-28 11:22:46` `b1475daa` “Perhaps peace is not the absence of enemies, but the courage to stop creating them.”
+- `2026-12-28 11:22:46` `cf632b76` “The world will always find a reason to wage war. We must find a better reason to end one.”
