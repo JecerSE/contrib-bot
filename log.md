@@ -1990,3 +1990,4 @@
 - `2026-12-28 11:22:46` `5a0ba84a` “A name is the smallest monument we can give someone who has disappeared.”
 - `2026-12-28 11:22:46` `c1ca646d` “The most dangerous lie is the one that makes cruelty feel necessary.”
 - `2026-12-28 11:22:46` `67ca8042` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
+- `2026-12-28 11:22:46` `7f90c1b6` “If tomorrow must be built upon our graves, then let tomorrow at least be worth living in.”
