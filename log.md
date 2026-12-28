@@ -1988,3 +1988,4 @@
 - `2026-12-28 11:22:45` `e519164c` “The future does not belong to those who predict it, but to those who refuse to surrender it.”
 - `2026-12-28 11:22:46` `a62c9400` “The most dangerous lie is the one that makes cruelty feel necessary.”
 - `2026-12-28 11:22:46` `5a0ba84a` “A name is the smallest monument we can give someone who has disappeared.”
+- `2026-12-28 11:22:46` `c1ca646d` “The most dangerous lie is the one that makes cruelty feel necessary.”
