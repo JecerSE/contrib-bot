@@ -1984,3 +1984,4 @@
 - `2026-12-27 10:12:38` `994af6ee` “You may defeat an army and still lose everything worth defending.”
 - `2026-12-27 10:12:38` `7f5a8646` “You cannot save a person by taking away every choice that makes them human.”
 - `2026-12-28 11:22:45` `21ad805d` “The tragedy of immortality would not be living forever. It would be watching every reason to live disappear.”
+- `2026-12-28 11:22:45` `6b1845a0` “The future is not innocent simply because it has not happened yet.”
