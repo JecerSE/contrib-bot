@@ -2000,3 +2000,4 @@
 - `2026-12-28 11:22:46` `7239c4cf` “The strongest walls are often built by those who are most afraid.”
 - `2026-12-28 11:22:46` `cd135d7e` “A promise made to the dead is meaningless if we abandon the living to keep it.”
 - `2026-12-28 11:22:46` `5f53c707` “We call them casualties because numbers are easier to mourn than names.”
+- `2026-12-28 11:22:46` `6d191e9b` “You cannot save everyone. But that does not make the ones you save insignificant.”
