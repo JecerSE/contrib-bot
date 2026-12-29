@@ -2017,3 +2017,4 @@
 - `2026-12-29 10:53:55` `cce2a267` “You cannot save a person by taking away every choice that makes them human.”
 - `2026-12-29 10:53:55` `7f614f46` “The future is not innocent simply because it has not happened yet.”
 - `2026-12-29 10:53:55` `d3febf79` “We were born beneath the same sky, yet somehow learned to call one another enemies.”
+- `2026-12-29 10:53:55` `485da8a7` “A name is the smallest monument we can give someone who has disappeared.”
