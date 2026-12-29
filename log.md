@@ -2020,3 +2020,4 @@
 - `2026-12-29 10:53:55` `485da8a7` “A name is the smallest monument we can give someone who has disappeared.”
 - `2026-12-29 10:53:55` `c32c3dac` “I do not need the world to forgive me. I need it to stop making the same mistakes.”
 - `2026-12-29 10:53:55` `330c95d1` “A promise made to the dead is meaningless if we abandon the living to keep it.”
+- `2026-12-29 10:53:55` `7d5d4a5d` “You may defeat an army and still lose everything worth defending.”
