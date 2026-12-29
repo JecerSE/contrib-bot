@@ -2015,3 +2015,4 @@
 - `2026-12-29 10:53:55` `9c7bad5c` “The past may explain our hatred, but it cannot excuse what we do with it.”
 - `2026-12-29 10:53:55` `136ff153` “You call it peace because you have never been the one forced to kneel.”
 - `2026-12-29 10:53:55` `cce2a267` “You cannot save a person by taking away every choice that makes them human.”
+- `2026-12-29 10:53:55` `7f614f46` “The future is not innocent simply because it has not happened yet.”
