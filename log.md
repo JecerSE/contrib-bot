@@ -2010,3 +2010,4 @@
 - `2026-12-28 11:22:46` `2a20d82f` “No one is born wanting to become a weapon. Someone always teaches them.”
 - `2026-12-28 11:22:46` `2ae382f8` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
 - `2026-12-29 10:53:55` `51afcddc` “We survived the catastrophe, yet somehow forgot how to live.”
+- `2026-12-29 10:53:55` `429e1930` “A future without suffering may be impossible. A future where suffering is deliberately inflicted is a choice.”
