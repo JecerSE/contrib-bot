@@ -2013,3 +2013,4 @@
 - `2026-12-29 10:53:55` `429e1930` “A future without suffering may be impossible. A future where suffering is deliberately inflicted is a choice.”
 - `2026-12-29 10:53:55` `4e1a7c84` “We are not innocent merely because our enemies are cruel.”
 - `2026-12-29 10:53:55` `9c7bad5c` “The past may explain our hatred, but it cannot excuse what we do with it.”
+- `2026-12-29 10:53:55` `136ff153` “You call it peace because you have never been the one forced to kneel.”
