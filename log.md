@@ -2031,3 +2031,4 @@
 - `2026-12-30 10:40:42` `6a9fdc59` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
 - `2026-12-30 10:40:42` `75a4245b` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
 - `2026-12-30 10:40:42` `82c90fe4` “Even if the world cannot be saved, the person standing beside you can still be worth saving.”
+- `2026-12-30 10:40:42` `c4d94f8f` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
