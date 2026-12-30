@@ -2035,3 +2035,4 @@
 - `2026-12-30 10:40:42` `60958775` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
 - `2026-12-30 10:40:42` `5502c744` “Even now, after everything, I still want to believe that people can choose differently.”
 - `2026-12-30 10:40:42` `52f54ff1` “You cannot save everyone. But that does not make the ones you save insignificant.”
+- `2026-12-30 10:40:42` `29c64bca` “A future without suffering may be impossible. A future where suffering is deliberately inflicted is a choice.”
