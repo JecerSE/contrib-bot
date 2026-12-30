@@ -2021,3 +2021,4 @@
 - `2026-12-29 10:53:55` `c32c3dac` “I do not need the world to forgive me. I need it to stop making the same mistakes.”
 - `2026-12-29 10:53:55` `330c95d1` “A promise made to the dead is meaningless if we abandon the living to keep it.”
 - `2026-12-29 10:53:55` `7d5d4a5d` “You may defeat an army and still lose everything worth defending.”
+- `2026-12-30 10:40:42` `d2cb2d16` “We inherited a broken world. That does not give us permission to break it further.”
