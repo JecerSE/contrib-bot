@@ -2029,3 +2029,4 @@
 - `2026-12-30 10:40:42` `c51102df` “A leader's greatest failure is not losing a battle. It is forgetting the people the battle was supposed to protect.”
 - `2026-12-30 10:40:42` `fb55c201` “Tell me, if survival demands that we abandon our humanity, what exactly are we surviving for?”
 - `2026-12-30 10:40:42` `6a9fdc59` “If the truth destroys everything we built, perhaps everything we built deserved to be questioned.”
+- `2026-12-30 10:40:42` `75a4245b` “The greatest tragedy is not that people die. It is that we sometimes decide their deaths were inevitable.”
