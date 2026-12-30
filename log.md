@@ -2025,3 +2025,4 @@
 - `2026-12-30 10:40:42` `7d5a33f6` “Every fallen enemy was someone else's reason to keep going.”
 - `2026-12-30 10:40:42` `4681938a` “I have seen heroes become tyrants and villains die protecting strangers. The world is rarely so simple.”
 - `2026-12-30 10:40:42` `ffc3aa5c` “Sometimes the bravest thing a warrior can do is put down their weapon.”
+- `2026-12-30 10:40:42` `3de92e40` “Perhaps courage is simply being afraid and refusing to let fear make every decision.”
