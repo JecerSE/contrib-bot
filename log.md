@@ -2034,3 +2034,4 @@
 - `2026-12-30 10:40:42` `c4d94f8f` “I do not want to be remembered as someone who was right. I want to be remembered as someone who tried to do right.”
 - `2026-12-30 10:40:42` `60958775` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
 - `2026-12-30 10:40:42` `5502c744` “Even now, after everything, I still want to believe that people can choose differently.”
+- `2026-12-30 10:40:42` `52f54ff1` “You cannot save everyone. But that does not make the ones you save insignificant.”
