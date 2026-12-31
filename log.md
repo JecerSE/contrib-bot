@@ -2049,3 +2049,4 @@
 - `2026-12-31 10:47:54` `5a736d6d` “We call it the cost of progress when we do not want to admit who paid the price.”
 - `2026-12-31 10:47:54` `75f89840` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-31 10:47:54` `53a588c5` “The snow covers every footprint eventually. It does not mean no one ever walked there.”
+- `2026-12-31 10:47:54` `7e817da2` “The past is not a prison unless we keep rebuilding its walls.”
