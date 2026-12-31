@@ -2058,3 +2058,4 @@
 - `2026-12-31 10:47:54` `778a4d11` “Do not ask me whether I believe in humanity. Ask me what I am willing to do for it.”
 - `2026-12-31 10:47:54` `8b18658b` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
 - `2026-12-31 10:47:54` `53d131c6` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
+- `2026-12-31 10:47:54` `c625e0ef` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
