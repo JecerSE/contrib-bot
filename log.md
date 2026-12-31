@@ -2040,3 +2040,4 @@
 - `2026-12-31 10:47:54` `550bb188` “A soldier's final prayer is rarely for victory. Usually, it is for someone waiting at home.”
 - `2026-12-31 10:47:54` `f96be31f` “The world calls us dangerous because it is easier than admitting what made us this way.”
 - `2026-12-31 10:47:54` `faddd836` “The future is not innocent simply because it has not happened yet.”
+- `2026-12-31 10:47:54` `4cd76055` “You cannot save a person by taking away every choice that makes them human.”
