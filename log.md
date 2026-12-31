@@ -2055,3 +2055,4 @@
 - `2026-12-31 10:47:54` `1ace4259` “Even now, after everything, I still want to believe that people can choose differently.”
 - `2026-12-31 10:47:54` `23003780` “What is a nation worth if its people must disappear for it to survive?”
 - `2026-12-31 10:47:54` `440df0c2` “One day, someone will inherit the world we leave behind. I hope they will not have to understand us to forgive us.”
+- `2026-12-31 10:47:54` `778a4d11` “Do not ask me whether I believe in humanity. Ask me what I am willing to do for it.”
