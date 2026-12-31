@@ -2050,3 +2050,4 @@
 - `2026-12-31 10:47:54` `75f89840` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-31 10:47:54` `53a588c5` “The snow covers every footprint eventually. It does not mean no one ever walked there.”
 - `2026-12-31 10:47:54` `7e817da2` “The past is not a prison unless we keep rebuilding its walls.”
+- `2026-12-31 10:47:54` `c37ee378` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
