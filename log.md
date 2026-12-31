@@ -2041,3 +2041,4 @@
 - `2026-12-31 10:47:54` `f96be31f` “The world calls us dangerous because it is easier than admitting what made us this way.”
 - `2026-12-31 10:47:54` `faddd836` “The future is not innocent simply because it has not happened yet.”
 - `2026-12-31 10:47:54` `4cd76055` “You cannot save a person by taking away every choice that makes them human.”
+- `2026-12-31 10:47:54` `184cbbf0` “A person who has lost everything can still decide what they will become next.”
