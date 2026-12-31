@@ -2036,3 +2036,4 @@
 - `2026-12-30 10:40:42` `5502c744` “Even now, after everything, I still want to believe that people can choose differently.”
 - `2026-12-30 10:40:42` `52f54ff1` “You cannot save everyone. But that does not make the ones you save insignificant.”
 - `2026-12-30 10:40:42` `29c64bca` “A future without suffering may be impossible. A future where suffering is deliberately inflicted is a choice.”
+- `2026-12-31 10:47:54` `463f0194` “A child should never have to understand why the world hates them.”
