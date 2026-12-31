@@ -2052,3 +2052,4 @@
 - `2026-12-31 10:47:54` `7e817da2` “The past is not a prison unless we keep rebuilding its walls.”
 - `2026-12-31 10:47:54` `c37ee378` “A weapon cannot decide whether its wielder is right. That responsibility belongs to the hand that holds it.”
 - `2026-12-31 10:47:54` `aebc3ec2` “You cannot build a home by teaching everyone inside it to fear the door.”
+- `2026-12-31 10:47:54` `1ace4259` “Even now, after everything, I still want to believe that people can choose differently.”
