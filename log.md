@@ -2066,3 +2066,4 @@
 - `2027-01-01 10:58:58` `f9e1ec09` “What is a nation worth if its people must disappear for it to survive?”
 - `2027-01-01 10:58:58` `f6d5d10c` “We are not innocent merely because our enemies are cruel.”
 - `2027-01-01 10:58:58` `588663d3` “The innocent are not protected by good intentions. Someone must stand between them and the world.”
+- `2027-01-01 10:58:58` `66f1aee2` “A flag cannot bury the people who died beneath it.”
