@@ -2067,3 +2067,4 @@
 - `2027-01-01 10:58:58` `f6d5d10c` “We are not innocent merely because our enemies are cruel.”
 - `2027-01-01 10:58:58` `588663d3` “The innocent are not protected by good intentions. Someone must stand between them and the world.”
 - `2027-01-01 10:58:58` `66f1aee2` “A flag cannot bury the people who died beneath it.”
+- `2027-01-01 10:58:58` `236ca6c5` “We call it the cost of progress when we do not want to admit who paid the price.”
