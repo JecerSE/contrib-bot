@@ -2070,3 +2070,4 @@
 - `2027-01-01 10:58:58` `236ca6c5` “We call it the cost of progress when we do not want to admit who paid the price.”
 - `2027-01-01 10:58:58` `bd57a655` “You cannot build a home by teaching everyone inside it to fear the door.”
 - `2027-01-01 10:58:58` `01b42718` “If you believe your cause is just, you should be willing to question it.”
+- `2027-01-01 10:58:58` `07857b10` “I do not fear dying for a cause. I fear discovering that the cause never cared whether I lived.”
