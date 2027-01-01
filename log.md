@@ -2078,3 +2078,4 @@
 - `2027-01-01 10:58:58` `b1ff57f1` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
 - `2027-01-01 10:58:58` `cd57e204` “Every fallen enemy was someone else's reason to keep going.”
 - `2027-01-01 10:58:58` `b62aeabc` “What is a nation worth if its people must disappear for it to survive?”
+- `2027-01-01 10:58:58` `8a926359` “The tragedy of immortality would not be living forever. It would be watching every reason to live disappear.”
