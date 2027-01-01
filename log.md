@@ -2084,3 +2084,4 @@
 - `2027-01-01 10:58:58` `423bd277` “Sometimes the people who need saving most are the ones who have forgotten how to ask.”
 - `2027-01-01 10:58:58` `1c8928ad` “We are not innocent merely because our enemies are cruel.”
 - `2027-01-01 10:58:58` `b34054ed` “Do not ask me whether I believe in humanity. Ask me what I am willing to do for it.”
+- `2027-01-01 10:58:58` `fe8f477b` “What is a nation worth if its people must disappear for it to survive?”
