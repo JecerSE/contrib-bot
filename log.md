@@ -2064,3 +2064,4 @@
 - `2027-01-01 10:58:58` `7b668794` “Perhaps forgiveness is not forgetting what happened, but refusing to let it happen again.”
 - `2027-01-01 10:58:58` `99a559fe` “History remembers the victors. The land remembers everyone.”
 - `2027-01-01 10:58:58` `f9e1ec09` “What is a nation worth if its people must disappear for it to survive?”
+- `2027-01-01 10:58:58` `f6d5d10c` “We are not innocent merely because our enemies are cruel.”
