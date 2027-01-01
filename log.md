@@ -2062,3 +2062,4 @@
 - `2026-12-31 10:47:54` `18649072` “There are people who survive every disaster only to spend the rest of their lives waiting for the next one.”
 - `2026-12-31 10:47:54` `411a5a24` “The cruelest thing about hatred is how easily it convinces us that we are the victims.”
 - `2027-01-01 10:58:58` `7b668794` “Perhaps forgiveness is not forgetting what happened, but refusing to let it happen again.”
+- `2027-01-01 10:58:58` `99a559fe` “History remembers the victors. The land remembers everyone.”
