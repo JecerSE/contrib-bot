@@ -2089,3 +2089,4 @@
 - `2027-01-02 10:17:30` `70a35051` “The tragedy of immortality would not be living forever. It would be watching every reason to live disappear.”
 - `2027-01-02 10:17:30` `a153d625` “The most dangerous lie is the one that makes cruelty feel necessary.”
 - `2027-01-02 10:17:30` `1891ad96` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
+- `2027-01-02 10:17:30` `dc460978` “You cannot undo a tragedy by becoming the next person who causes one.”
