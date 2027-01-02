@@ -2114,3 +2114,4 @@
 - `2027-01-02 10:17:31` `e8a88087` “If you must hate someone, at least have the courage to look them in the eyes.”
 - `2027-01-02 10:17:31` `f893066d` “The world does not owe us happiness. That does not mean we must surrender the right to seek it.”
 - `2027-01-02 10:17:31` `13006b4d` “The strongest walls are often built by those who are most afraid.”
+- `2027-01-02 10:17:31` `ed2a9e6d` “We do not fight because we believe we can win. We fight because surrender has already cost us too much.”
