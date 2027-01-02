@@ -2118,3 +2118,4 @@
 - `2027-01-02 10:17:32` `51c7c4f8` “When the world asks you to become a monster, surviving with your humanity intact is a victory of its own.”
 - `2027-01-02 10:17:32` `d357438a` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
 - `2027-01-02 10:17:32` `41e0b23e` “We call it the cost of progress when we do not want to admit who paid the price.”
+- `2027-01-02 10:17:32` `92a3a4c4` “The world calls us dangerous because it is easier than admitting what made us this way.”
