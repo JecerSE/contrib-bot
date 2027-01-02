@@ -2093,3 +2093,4 @@
 - `2027-01-02 10:17:30` `1e630949` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
 - `2027-01-02 10:17:30` `f90f471c` “A leader's greatest failure is not losing a battle. It is forgetting the people the battle was supposed to protect.”
 - `2027-01-02 10:17:30` `59bbc78a` “A child should never have to understand why the world hates them.”
+- `2027-01-02 10:17:30` `aa9adbca` “You call it peace because you have never been the one forced to kneel.”
