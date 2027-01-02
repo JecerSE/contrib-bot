@@ -2091,3 +2091,4 @@
 - `2027-01-02 10:17:30` `1891ad96` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
 - `2027-01-02 10:17:30` `dc460978` “You cannot undo a tragedy by becoming the next person who causes one.”
 - `2027-01-02 10:17:30` `1e630949` “I have seen people smile at their executioners because they refused to let fear own their final moment.”
+- `2027-01-02 10:17:30` `f90f471c` “A leader's greatest failure is not losing a battle. It is forgetting the people the battle was supposed to protect.”
