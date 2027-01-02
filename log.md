@@ -2120,3 +2120,4 @@
 - `2027-01-02 10:17:32` `41e0b23e` “We call it the cost of progress when we do not want to admit who paid the price.”
 - `2027-01-02 10:17:32` `92a3a4c4` “The world calls us dangerous because it is easier than admitting what made us this way.”
 - `2027-01-02 10:17:32` `bf2f738a` “We speak of sacrifice as though suffering automatically makes us righteous.”
+- `2027-01-02 10:17:32` `54b47f7b` “Even now, after everything, I still want to believe that people can choose differently.”
