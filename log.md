@@ -2121,3 +2121,4 @@
 - `2027-01-02 10:17:32` `92a3a4c4` “The world calls us dangerous because it is easier than admitting what made us this way.”
 - `2027-01-02 10:17:32` `bf2f738a` “We speak of sacrifice as though suffering automatically makes us righteous.”
 - `2027-01-02 10:17:32` `54b47f7b` “Even now, after everything, I still want to believe that people can choose differently.”
+- `2027-01-02 10:17:32` `20ce0250` “We wanted a better world. Somewhere along the way, we began deciding who deserved to live in it.”
