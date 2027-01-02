@@ -2104,3 +2104,4 @@
 - `2027-01-02 10:17:31` `dd60cfaa` “I have no answer for why good people suffer. I only know that their suffering should never be treated as ordinary.”
 - `2027-01-02 10:17:31` `9a38aea2` “We do not fight because we believe we can win. We fight because surrender has already cost us too much.”
 - `2027-01-02 10:17:31` `e623909a` “The cruelest chains are those we convince ourselves we deserve.”
+- `2027-01-02 10:17:31` `3dfc2175` “I would rather face an uncertain future with my own choices than a perfect future someone chose for me.”
