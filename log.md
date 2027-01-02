@@ -2088,3 +2088,4 @@
 - `2027-01-02 10:17:30` `ce680d90` “Some people carry swords. Others carry the memory of everyone those swords have killed.”
 - `2027-01-02 10:17:30` `70a35051` “The tragedy of immortality would not be living forever. It would be watching every reason to live disappear.”
 - `2027-01-02 10:17:30` `a153d625` “The most dangerous lie is the one that makes cruelty feel necessary.”
+- `2027-01-02 10:17:30` `1891ad96` “If I close my eyes, I can pretend the battlefield is quiet. But I cannot pretend the voices are gone.”
