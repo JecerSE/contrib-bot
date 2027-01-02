@@ -2095,3 +2095,4 @@
 - `2027-01-02 10:17:30` `59bbc78a` “A child should never have to understand why the world hates them.”
 - `2027-01-02 10:17:30` `aa9adbca` “You call it peace because you have never been the one forced to kneel.”
 - `2027-01-02 10:17:30` `93084364` “We cannot demand that people trust us while refusing to tell them what we are doing.”
+- `2027-01-02 10:17:30` `bcf373ee` “A hero is often just the person who remained when everyone else found a reason to leave.”
